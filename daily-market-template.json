@@ -1,58 +1,58 @@
 {
-  "date": "11/25/26",
-  "time": "2:06 PM PT",
+  "date": "11/30/26",
+  "time": "9:52 AM PT",
   "real_estate": {
-    "rate_30year": "7.26%",
-    "rate_15year": "6.82%",
-    "homebuilder": "Bay Area home prices kept pace with inflation while the nation's slipped for a 16th month.",
-    "commentary": "Mortgage rates fell. Mortgage News Daily's 30-year average is 7.26%, down 0.06 from Tuesday and 0.20 from a week ago, with the 15-year at 6.82%. On today's $1,218,320 Fremont median with 20% down, that is about $6,655 a month in principal and interest.\n\nHome prices are rising, just not faster than everything else. S&P's Case-Shiller national index rose 2.1% in the year to September while consumer prices rose 3.7%, the 16th straight month home prices fell after inflation, S&P said Tuesday. Market Briefs had those numbers right.\n\nThe Bay Area did better (chart). The San Francisco metro index, which covers Alameda, Contra Costa, Marin, San Francisco and San Mateo counties, rose 3.73%, fifth of 19 metros and even with inflation to the rounding. Only Chicago, New York, Miami and Cleveland beat inflation.\n\nWednesday's export shows 2,157 board wide, from 2,207 Tuesday, with 139 coming soon and 66 brand new. The five city ledger is 555, from 562: Fremont (196) added one, Hayward (156) lost six, Milpitas (82) lost two, and Newark (67) and Union City (54) held.\n\nWhat this means for you: if you own here, your home has about held its value after inflation over the past year, which most of the country cannot say. If you are buying, the holiday weeks bring fewer competing buyers, and 191 homes in our five cities have been on the market 60 days or longer.\n\n• Board wide: 2,157 listings across our 15 city table, counting active and in contract together, with 139 coming soon and 66 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 555 listings across Fremont, Hayward, Milpitas, Newark and Union City. 482 are on the market and 73 are coming soon.\n• Fremont: 196 live, 157 active, 28 coming soon and 9 brand new. The median on market list price is $1,218,320 at $783 a square foot, and the typical active listing has been out 41 days.\n• The rest of the ledger: Hayward 156, Milpitas 82, Newark 67, Union City 54.\n• Across all five cities the median is $999,894 at $667 a square foot. 244 homes are priced under a million, and 191 have been sitting 60 days or longer.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/caseshiller-112526.png",
-      "alt": "Ranked bar chart of S&P Cotality Case-Shiller home price changes in the year to September 2026 for 19 metros, against inflation of 3.74%: Chicago 6.9%, New York 5.8%, Miami 4.6%, Cleveland 4.0%, San Francisco metro 3.73% (highlighted), down to Seattle at minus 1.9%. U.S. national 2.1%.",
-      "caption": "The San Francisco metro's 3.73% gain kept pace with inflation; only four metros beat it.",
-      "source": "S&P Dow Jones Indices and Cotality; BLS"
-    }
+    "rate_30year": "7.29%",
+    "rate_15year": "6.93%",
+    "homebuilder": "Rates edged up after the holiday, and local listings thinned.",
+    "commentary": "Mortgage rates ticked up. Mortgage News Daily's 30-year average was 7.29% on Friday, up 0.03 from Wednesday but down 0.04 from a week earlier, with the 15-year at 6.93%. On today's $1,242,321 Fremont median with 20% down, that is about $6,807 a month in principal and interest, on a loan that still fits under Alameda County's $1,249,125 conforming limit.\n\nInventory thinned over the holiday. Monday's export shows 2,114 board wide, from 2,157 Wednesday, with 131 coming soon and 28 brand new, down from 66. The five city ledger is 548, from 555: Fremont (195) lost one, Hayward (152) lost four, Milpitas (81) and Newark (66) lost one each, and Union City (54) held.\n\nWhat this means for you: if you are buying, 201 homes in our five cities have been on the market 60 days or longer, and sellers who have waited two months are often the most open to an offer. If you are selling, few new listings are arriving to compete with yours before January.\n\n• Board wide: 2,114 listings across our 15 city table, counting active and in contract together, with 131 coming soon and 28 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 548 listings across Fremont, Hayward, Milpitas, Newark and Union City. 476 are on the market and 72 are coming soon.\n• Fremont: 195 live, 162 active, 29 coming soon and 3 brand new. The median on market list price is $1,242,321 at $786 a square foot, and the typical active listing has been out 47 days.\n• The rest of the ledger: Hayward 152, Milpitas 81, Newark 66, Union City 54.\n• Across all five cities the median is $1,010,000 at $671 a square foot. 236 homes are priced under a million, and 201 have been sitting 60 days or longer."
   },
   "stocks": {
-    "sp500": "7,182.78 (-0.25%)",
-    "dow": "50,182.95 (+0.33%)",
-    "nasdaq": "23,585.80 (-0.62%)",
-    "note": "Cards are Wednesday's close against Tuesday's.",
-    "news": "Nvidia slid for a second day. It fell 3.91% to $149.30, leaving it 19.9% below where it started the year, and Micron lost 4.53%. The Nasdaq fell 0.62% and the S&P 500 0.25%, while the Dow rose 0.33% to 50,182.95. Anthropic rose 1.08% to $82.79, still below its $83 offering price.\n\nMarkets are closed Thursday for Thanksgiving, and Friday's session ends early, at 10 a.m. Pacific. Chip investors could use the long weekend."
+    "sp500": "7,297.49 (+1.60%)",
+    "dow": "50,774.94 (+1.18%)",
+    "nasdaq": "24,129.50 (+2.31%)",
+    "note": "Cards are Friday's close, a shortened holiday session, against Wednesday's.",
+    "news": "Stocks finished the holiday week with a rally. In Friday's shortened session the Nasdaq jumped 2.31%, the S&P 500 1.60% and the Dow 1.18% to 50,774.94. Anthropic rose 10.98% to $91.88, back above its $83 offering price, SpaceX gained 4.83% and Nvidia added 0.80% to $150.49.\n\nRegulators closed United Fidelity Bank of Evansville, Indiana, on Friday, the seventh U.S. bank failure this year (chart), the most in any year since 2017, and the largest since 2024. It had about $5.9 billion in assets and $5.4 billion in deposits. First Citizens took over substantially all of both, and the FDIC said customers keep all of their funds and deposit insurance coverage. The FDIC puts the cost to its insurance fund at $1.83 billion. One of this year's seven was in California: Nano Banc of Irvine, in September.\n\nSeven failures is a lot next to recent years and very few next to 2010, when 157 banks closed.",
+    "feature_image": {
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/bank-failures-113026.png",
+      "alt": "Bar chart of U.S. bank failures per year: 4 in 2020, 0 in 2021, 0 in 2022, 5 in 2023 (including Silicon Valley Bank, Signature and First Republic), 2 in 2024, 2 in 2025 and 7 in 2026 through Nov. 30, the seventh being United Fidelity with about $5.9 billion in assets.",
+      "caption": "Seven U.S. banks have failed in 2026, the most in any year since 2017.",
+      "source": "FDIC Failed Bank List; FDIC press release, Nov. 27, 2026"
+    }
   },
   "economy": {
-    "us10year": "4.85% (-0.06%)",
-    "gold": "$3,535.80 (-0.73%)",
-    "silver": "$40.06 (-1.78%)",
-    "wti": "$91.40 (+2.27%)",
+    "us10year": "4.94% (+0.09%)",
+    "gold": "$3,639.60 (+2.94%)",
+    "silver": "$43.17 (+7.76%)",
+    "wti": "$95.44 (+0.88%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is Treasury's official Wednesday close. Gold and silver are Wednesday's December COMEX settlements. Brent is Tuesday's ICE settlement (January), the latest from our locked source.",
-    "commentary": "Consumers are in a better mood. The Conference Board's consumer confidence index rose 11.4 points to 103.3 in November, back to levels last seen in January 2025, as 30.8% of consumers said jobs are plentiful, up from 26.2% in October. Plans to buy homes improved slightly, though consumers still expect 5.7% inflation over the next year.\n\nChina kept its ban on U.S.-bound gallium, germanium and antimony on hold through Jan. 27, Bloomberg reported Tuesday, extending a pause that was due to end Friday. The U.S. Geological Survey puts China's share of 2025 world production at 99% for low purity gallium, used in chips, 80% for natural graphite, used in batteries, and 36% for mined antimony, where Russia and Tajikistan together mine nearly half (chart).\n\nThe 10-year Treasury closed at 4.85%, down 0.06 point. Gold settled at $3,535.80, down 0.73%, and silver at $40.06, down 1.78%. Brent settled Tuesday at $91.40, up 2.27%.\n\nShoppers are feeling better just in time for Black Friday. Their credit cards get the final say.",
+    "note": "The 10-Year is Treasury's official Friday close. Gold and silver are Friday's December COMEX settlements and Brent is Friday's ICE settlement (January), all against Wednesday.",
+    "commentary": "Shoppers stayed home and clicked. Americans spent a record $13.1 billion online on Black Friday, up 11% from $11.8 billion a year ago and above Adobe's forecast of about $12.9 billion, Reuters reported from Adobe Analytics data (chart). Store visits fell 2.2%, according to PassBy, and Adobe expects $15.1 billion online on Cyber Monday, up 6.2%. The chart's dollars are not adjusted for inflation, so part of each year's gain is higher prices.\n\nPrecious metals had a big Friday. Gold settled at $3,639.60, up 2.94% from Wednesday, and silver jumped 7.76% to $43.17. Market Briefs' $3,665 gold is a Sunday night trading price, not a settlement.\n\nThe 10-year Treasury closed Friday at 4.94%, up 0.09 point. Market Briefs had the level right but put the change at 0.01. Brent's January contract settled at $95.44, up 0.88%.\n\nThe shopping happens in November. The statements arrive in December.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/china-minerals-112526.png",
-      "alt": "Stacked bar chart of China's share of world production in 2025: low purity gallium 99%, natural graphite 80% (Madagascar 5% and Tanzania 4% next), mined antimony 36% (Russia 29% and Tajikistan 20% next).",
-      "caption": "China produces 99% of the world's low purity gallium and 80% of its natural graphite.",
-      "source": "U.S. Geological Survey, Mineral Commodity Summaries 2026"
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/black-friday-online-113026.png",
+      "alt": "Line chart of U.S. online spending on Black Friday from Adobe Analytics: $9.0 billion in 2020, $8.9 billion in 2021, $9.12 billion in 2022, $9.8 billion in 2023, $10.8 billion in 2024, $11.8 billion in 2025 and a record $13.1 billion in 2026, up 11%.",
+      "caption": "Black Friday online spending hit a record $13.1 billion, up 11% from 2025.",
+      "source": "Adobe Analytics; 2026 as reported by Reuters"
     }
   },
   "crypto": {
-    "btc": "$60,093 (+0.32%)",
-    "eth": "$1,682.53 (+0.09%)",
-    "xrp": "$0.94 (+1.78%)",
-    "commentary": "Bitcoin edged back above $60,000. It was near $60,093 at 2:05 PM PT, up 0.32% over 24 hours on CoinGecko. Ether was near $1,682.53 (+0.09%) and XRP near $0.94 (+1.78%).\n\nCrypto did not follow chips down today. After seven losing weeks, a quiet day counts as progress."
+    "btc": "$58,865 (-1.82%)",
+    "eth": "$1,640.38 (-0.89%)",
+    "xrp": "$0.93 (-1.80%)",
+    "commentary": "Bitcoin slipped back below $60,000. It was near $58,865 at 9:52 AM PT, down 1.82% over 24 hours on CoinGecko. Ether was near $1,640.38 (-0.89%) and XRP near $0.93 (-1.80%).\n\nStocks rallied Friday. Crypto mostly sat it out."
   },
   "sources": [
-    "https://press.spglobal.com/2026-11-24-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-September-2026",
-    "https://www.bls.gov/cpi/",
-    "https://www.conference-board.org/topics/consumer-confidence",
-    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
-    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/china-extends-pause-on-us-minerals-ban-to-maintain-truce",
-    "https://www.cnbc.com/quotes/.SPX",
-    "https://www.cnbc.com/quotes/@GC.1",
+    "https://www.fdic.gov/bank-failures/failed-bank-list",
+    "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+    "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
     "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+    "https://www.cnbc.com/quotes/.SPX",
+    "https://www.cnbc.com/quotes/@GC.1",
+    "https://www.cnbc.com/quotes/@SI.1",
+    "https://www.cnbc.com/quotes/@LCO.1",
     "https://www.coingecko.com/en/coins/bitcoin"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/53a115cc-7c12-4bb6-a6da-d5ae337d084b",
-  "qr_code_path": "note-qr-53a115cc.png"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/408d96fc-3171-49e6-ab26-3ea6d77050f2",
+  "qr_code_path": "note-qr-408d96fc.png"
 }
