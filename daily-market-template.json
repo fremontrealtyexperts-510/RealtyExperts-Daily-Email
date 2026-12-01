@@ -1,58 +1,67 @@
 {
-  "date": "11/30/26",
-  "time": "9:52 AM PT",
+  "date": "12/01/26",
+  "time": "8:05 AM PT",
   "real_estate": {
-    "rate_30year": "7.29%",
-    "rate_15year": "6.93%",
-    "homebuilder": "Rates edged up after the holiday, and local listings thinned.",
-    "commentary": "Mortgage rates ticked up. Mortgage News Daily's 30-year average was 7.29% on Friday, up 0.03 from Wednesday but down 0.04 from a week earlier, with the 15-year at 6.93%. On today's $1,242,321 Fremont median with 20% down, that is about $6,807 a month in principal and interest, on a loan that still fits under Alameda County's $1,249,125 conforming limit.\n\nInventory thinned over the holiday. Monday's export shows 2,114 board wide, from 2,157 Wednesday, with 131 coming soon and 28 brand new, down from 66. The five city ledger is 548, from 555: Fremont (195) lost one, Hayward (152) lost four, Milpitas (81) and Newark (66) lost one each, and Union City (54) held.\n\nWhat this means for you: if you are buying, 201 homes in our five cities have been on the market 60 days or longer, and sellers who have waited two months are often the most open to an offer. If you are selling, few new listings are arriving to compete with yours before January.\n\n• Board wide: 2,114 listings across our 15 city table, counting active and in contract together, with 131 coming soon and 28 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 548 listings across Fremont, Hayward, Milpitas, Newark and Union City. 476 are on the market and 72 are coming soon.\n• Fremont: 195 live, 162 active, 29 coming soon and 3 brand new. The median on market list price is $1,242,321 at $786 a square foot, and the typical active listing has been out 47 days.\n• The rest of the ledger: Hayward 152, Milpitas 81, Newark 66, Union City 54.\n• Across all five cities the median is $1,010,000 at $671 a square foot. 236 homes are priced under a million, and 201 have been sitting 60 days or longer."
+    "rate_30year": "7.31%",
+    "rate_15year": "6.95%",
+    "homebuilder": "Listings are thinning for the holidays, but supply is about even with a year ago.",
+    "commentary": "Listings are thinning for the holidays, but they are not scarce by last year's standard (charts). Across the 14 cities on our board both years, 1,426 homes are for sale today, down 18% from 1,746 on Nov. 2 and the fewest since early March. On Dec. 1, 2025 the same count was 1,400, so supply is about even with a year ago.\n\nWhat fell is the number of deals. 561 homes are in contract, down 22% from 717 a year ago, with Mortgage News Daily's 30-year average at 7.31% on Monday, up 0.02 from Friday and 1.09 points higher than a year ago (15-year 6.95%). That leaves about 2.5 homes for sale for every one in contract, up from about 2.\n\nOur cities split. Fremont has 159 homes for sale against 119 a year ago, up 34%, Newark 56 against 40 and Union City 47 against 32, while Hayward (134 from 166) and Oakland (415 from 536) have fewer. Last winter the count kept falling to 767 by Jan. 5 before spring listings arrived. On today's $1,249,990 Fremont median with 20% down, 7.31% works out to about $6,862 a month in principal and interest.\n\nWhat this means for you: if you are buying, the shrinking count hides more choice than a year ago and fewer competing offers, so there is room to negotiate. If you are selling, the next five weeks usually bring the fewest new listings of the year, and the buyers still looking in December are usually serious.\n\nThe listings take the holidays off. The serious buyers usually do not.\n\n• Board wide: 2,067 listings across our 15 city table, counting active and in contract together, from 2,114 Monday, with 136 coming soon and 37 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 536 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 548. 460 are on the market and 76 are coming soon.\n• Fremont: 190 live, 156 active, 31 coming soon and 2 brand new. The median on market list price is $1,249,990 at $787 a square foot, and the typical active listing has been out 48 days.\n• The rest of the ledger: Hayward 144, Milpitas 80, Newark 66, Union City 56.\n• Across all five cities the median is $1,000,000 at $671 a square foot. 229 homes are priced under a million, and 197 have been sitting 60 days or longer.",
+    "feature_images": [
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/board-inventory-trend-120126.png",
+        "alt": "Line chart of homes for sale and homes in contract each week across 14 East Bay cities on the MLS board, October 2025 to December 1, 2026. For sale fell from 1,972 in October 2025 to 1,400 on Dec. 1, 2025 and a low of 767 on Jan. 5, 2026, peaked near 2,000 in June 2026, and is 1,426 today. In contract was 717 on Dec. 1, 2025 and is 561 today.",
+        "caption": "Homes for sale fell 18% in a month but are about even with a year ago. Homes in contract are down 22%.",
+        "source": "Bay East MLS (Paragon) daily exports, first export of each week"
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/board-inventory-cities-120126.png",
+        "alt": "Bar chart of the change in homes for sale by city, Dec. 1, 2025 to Dec. 1, 2026: Livermore up 49% (88 to 131), Union City up 47% (32 to 47), Dublin up 46% (72 to 105), Newark up 40% (40 to 56), San Ramon up 38% (80 to 110), Fremont up 34% (119 to 159), Pleasanton up 10% (58 to 64), Danville up 5% (86 to 90), San Leandro down 3% (65 to 63), Castro Valley down 9% (44 to 40), Hayward down 19% (166 to 134) and Oakland down 23% (536 to 415).",
+        "caption": "Fremont, Newark and Union City have more homes for sale than a year ago. Hayward and Oakland have fewer.",
+        "source": "Bay East MLS (Paragon) daily exports, Dec. 1, 2025 and Dec. 1, 2026"
+      }
+    ]
   },
   "stocks": {
-    "sp500": "7,297.49 (+1.60%)",
-    "dow": "50,774.94 (+1.18%)",
-    "nasdaq": "24,129.50 (+2.31%)",
-    "note": "Cards are Friday's close, a shortened holiday session, against Wednesday's.",
-    "news": "Stocks finished the holiday week with a rally. In Friday's shortened session the Nasdaq jumped 2.31%, the S&P 500 1.60% and the Dow 1.18% to 50,774.94. Anthropic rose 10.98% to $91.88, back above its $83 offering price, SpaceX gained 4.83% and Nvidia added 0.80% to $150.49.\n\nRegulators closed United Fidelity Bank of Evansville, Indiana, on Friday, the seventh U.S. bank failure this year (chart), the most in any year since 2017, and the largest since 2024. It had about $5.9 billion in assets and $5.4 billion in deposits. First Citizens took over substantially all of both, and the FDIC said customers keep all of their funds and deposit insurance coverage. The FDIC puts the cost to its insurance fund at $1.83 billion. One of this year's seven was in California: Nano Banc of Irvine, in September.\n\nSeven failures is a lot next to recent years and very few next to 2010, when 157 banks closed.",
+    "sp500": "7,344.73 (+0.65%)",
+    "dow": "50,823.73 (+0.10%)",
+    "nasdaq": "24,479.21 (+1.45%)",
+    "note": "Cards are Monday's close against Friday's.",
+    "news": "The rally kept going Monday. The Nasdaq rose 1.45%, the S&P 500 0.65% to 7,344.73 and the Dow 0.10%. Anthropic jumped 15.86% to $106.45 and Alphabet 7.35%, Tesla (3.43%) and SpaceX (3.24%) rose on reports that the two Musk companies could merge, and Microsoft slipped 1.15%.\n\nThe cloud race is tightening (chart). In the July to September quarter, AWS revenue rose 39% to $45.98 billion, Microsoft's Azure 48% to $33.17 billion and Google Cloud 103% to $30.71 billion, according to the companies' earnings releases. Azure is now 72% of AWS's size and Google Cloud 67%, up from 68% and 46% a year earlier. Google credits demand for its AI infrastructure, and its figure includes sales of its TPU chip systems.\n\nAWS is still first. It just has more company.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/bank-failures-113026.png",
-      "alt": "Bar chart of U.S. bank failures per year: 4 in 2020, 0 in 2021, 0 in 2022, 5 in 2023 (including Silicon Valley Bank, Signature and First Republic), 2 in 2024, 2 in 2025 and 7 in 2026 through Nov. 30, the seventh being United Fidelity with about $5.9 billion in assets.",
-      "caption": "Seven U.S. banks have failed in 2026, the most in any year since 2017.",
-      "source": "FDIC Failed Bank List; FDIC press release, Nov. 27, 2026"
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/cloud-race-120126.png",
+      "alt": "Bar chart of quarterly cloud revenue, July to September 2025 vs 2026: AWS $33.01 billion to $45.98 billion (up 39%), Microsoft Azure $22.38 billion to $33.17 billion (up 48%), Google Cloud $15.16 billion to $30.71 billion (up 103%).",
+      "caption": "Azure is now 72% of AWS's size and Google Cloud 67%, up from 68% and 46% a year earlier.",
+      "source": "Amazon, Microsoft and Alphabet Q3 2026 earnings releases (SEC Form 8-K)"
     }
   },
   "economy": {
-    "us10year": "4.94% (+0.09%)",
-    "gold": "$3,639.60 (+2.94%)",
-    "silver": "$43.17 (+7.76%)",
-    "wti": "$95.44 (+0.88%)",
+    "us10year": "4.93% (-0.01%)",
+    "gold": "$3,637.70 (-0.05%)",
+    "silver": "$42.92 (-0.58%)",
+    "wti": "$95.66 (+0.23%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is Treasury's official Friday close. Gold and silver are Friday's December COMEX settlements and Brent is Friday's ICE settlement (January), all against Wednesday.",
-    "commentary": "Shoppers stayed home and clicked. Americans spent a record $13.1 billion online on Black Friday, up 11% from $11.8 billion a year ago and above Adobe's forecast of about $12.9 billion, Reuters reported from Adobe Analytics data (chart). Store visits fell 2.2%, according to PassBy, and Adobe expects $15.1 billion online on Cyber Monday, up 6.2%. The chart's dollars are not adjusted for inflation, so part of each year's gain is higher prices.\n\nPrecious metals had a big Friday. Gold settled at $3,639.60, up 2.94% from Wednesday, and silver jumped 7.76% to $43.17. Market Briefs' $3,665 gold is a Sunday night trading price, not a settlement.\n\nThe 10-year Treasury closed Friday at 4.94%, up 0.09 point. Market Briefs had the level right but put the change at 0.01. Brent's January contract settled at $95.44, up 0.88%.\n\nThe shopping happens in November. The statements arrive in December.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/11/black-friday-online-113026.png",
-      "alt": "Line chart of U.S. online spending on Black Friday from Adobe Analytics: $9.0 billion in 2020, $8.9 billion in 2021, $9.12 billion in 2022, $9.8 billion in 2023, $10.8 billion in 2024, $11.8 billion in 2025 and a record $13.1 billion in 2026, up 11%.",
-      "caption": "Black Friday online spending hit a record $13.1 billion, up 11% from 2025.",
-      "source": "Adobe Analytics; 2026 as reported by Reuters"
-    }
+    "note": "The 10-Year is Treasury's official Monday close. Gold and silver are Monday's December COMEX settlements and Brent is Monday's ICE settlement of the January contract, which expired that day, all against Friday.",
+    "commentary": "Monday was quiet. The 10-year Treasury, the yield mortgage rates follow, closed at 4.93%, down 0.01 point. Market Briefs had 4.95% and up 0.02. By 7:50 AM PT Tuesday it was trading near 5.04%, back above 5%.\n\nGold settled at $3,637.70, down 0.05%, and silver at $42.92, down 0.58%. Market Briefs' $3,624 gold is an overnight trading price, not a settlement. Brent's January contract settled at $95.66, up 0.23%, on its last trading day. February, the front month from Tuesday, settled Monday at $90.44, so tomorrow's oil card starts from a lower contract, not a lower market.\n\nThe calm lasted one session."
   },
   "crypto": {
-    "btc": "$58,865 (-1.82%)",
-    "eth": "$1,640.38 (-0.89%)",
-    "xrp": "$0.93 (-1.80%)",
-    "commentary": "Bitcoin slipped back below $60,000. It was near $58,865 at 9:52 AM PT, down 1.82% over 24 hours on CoinGecko. Ether was near $1,640.38 (-0.89%) and XRP near $0.93 (-1.80%).\n\nStocks rallied Friday. Crypto mostly sat it out."
+    "btc": "$61,051 (+3.60%)",
+    "eth": "$1,700.56 (+3.93%)",
+    "xrp": "$0.96 (+3.35%)",
+    "commentary": "Bitcoin is bouncing after its worst month since June 2022. It fell 23% in November, from about $77,400 to $59,600 at the month end close, by Coin Metrics' reference rate. It was near $61,051 at 8:04 AM PT, up 3.60% over 24 hours on CoinGecko. Ether was near $1,700.56 (+3.93%) and XRP near $0.96 (+3.35%).\n\nOne green day does not undo a red month."
   },
   "sources": [
-    "https://www.fdic.gov/bank-failures/failed-bank-list",
-    "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-    "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
     "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
     "https://www.cnbc.com/quotes/.SPX",
     "https://www.cnbc.com/quotes/@GC.1",
     "https://www.cnbc.com/quotes/@SI.1",
     "https://www.cnbc.com/quotes/@LCO.1",
-    "https://www.coingecko.com/en/coins/bitcoin"
+    "https://www.coingecko.com/en/coins/bitcoin",
+    "https://coinmetrics.io/community-network-data/"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/408d96fc-3171-49e6-ab26-3ea6d77050f2",
-  "qr_code_path": "note-qr-408d96fc.png"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/4d77ea42-402f-4a59-9899-fb8b4897b351",
+  "qr_code_path": "note-qr-4d77ea42.png"
 }
