@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/01/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/01/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 1, 2026: East Bay listings thinned 18% in a month but are about even with a year ago while homes in contract fell 22%, Google Cloud doubled and Azure grew 48% as the cloud race tightened, mortgage rates rose to 7.31%, and bitcoin bounced after its worst month since 2022.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+housing inventory, homes for sale, pending sales, year over year, Fremont, Hayward, Milpitas, Newark, Union City, Oakland, Alameda County, mortgage rates, Mortgage News Daily, AWS, Microsoft Azure, Google Cloud, cloud revenue, Anthropic, Alphabet, Tesla, SpaceX, S&P 500, Dow, Nasdaq, 10-Year Treasury, gold, silver, Brent, bitcoin
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
