@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/02/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/02/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 2, 2026: remembering Warren Buffett, who kept his $31,500 Omaha house and said kindness compounds, mortgage rates rose to 7.45% as the 10-year topped 5%, job openings hit their most since May 2024, and BYD passed Ford in Europe.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+Warren Buffett, Berkshire Hathaway, mortgage rates, Mortgage News Daily, 10-Year Treasury, job openings, JOLTS, BYD, Ford, ACEA, Europe car sales, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent, bitcoin
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
