@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/04/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/04/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 4, 2026: Fremont rents up 9.2% while U.S. rents barely turned positive, mortgage rates at 7.44%, Nvidia slides after Jensen Huang's Senate testimony, payrolls fell 6,000 in November, and bitcoin is down 40% this year.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+Fremont rent, Bay Area rent, Apartment List, mortgage rates, Mortgage News Daily, Nvidia, Jensen Huang, Snowflake, jobs report, 10-Year Treasury, bitcoin, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
