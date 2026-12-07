@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/07/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/07/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 7, 2026: mortgage rates eased to 7.37%, Nvidia filed a late notice for its quarterly report, Ferrari tops CNBC’s F1 team values at $10 billion, leisure jobs fell 31,000 in November, and bitcoin bounced off a nearly two year low.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+mortgage rates, Mortgage News Daily, Nvidia, SEC, Ferrari, Formula 1, F1 team valuations, jobs report, leisure and hospitality, 10-Year Treasury, Federal Reserve, bitcoin, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
