@@ -4,6 +4,9 @@ const fs = require('fs');
 const path = require('path');
 // Bay East MLS Rule 12.9 notice for the footer (zero dependency module, added 09/28/26).
 const { mlsNoticeHtml } = require('./lib/mls-notice');
+// Optional seasonal look + top_note photo gallery (zero dependency, added 12/07/26).
+// Inert unless daily-market-template.json sets "theme" or top_note.gallery.
+const { XMAS, isHolidayTheme, ribbon, galleryHtml, ornament } = require('./lib/holiday-theme');
 
 // ── Meridian palette (matches lib/html-builders.js + the harvrealtor.com report) ──
 // paper/ink/gold with the muted directional signal (sage up, clay down) approved 2026-07-06.
@@ -302,6 +305,12 @@ function generateHTML(data) {
   const dParts = data.date.split('/');
   const dateObj = new Date(2000 + parseInt(dParts[2], 10), parseInt(dParts[0], 10) - 1, parseInt(dParts[1], 10));
   const longDate = dateObj.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+  const xmas = isHolidayTheme(data);
+  const tn = data.top_note || {};
+  const tnBg = xmas ? XMAS.evergreen : PAL.ink;
+  const tnRule = xmas ? `4px solid ${XMAS.cranberry}` : `3px solid ${PAL.gold}`;
+  const tnAccent = xmas ? XMAS.goldText : PAL.gold;
+  const tnBody = xmas ? XMAS.cream : '#EDEAE2';
 
   // Head metadata below is for the GitHub Pages "View in Browser" page ONLY.
   // The <head> never survives a copy-paste of the rendered body into Outlook,
@@ -431,7 +440,11 @@ function generateHTML(data) {
     </tr>
     <tr>
       <td align="center" style="padding: 0 10px 32px 10px;">
-        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="email-container" bgcolor="#FFFFFF" style="background-color: #ffffff; max-width: 650px; border: 1px solid ${PAL.hair};">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="email-container" bgcolor="#FFFFFF" style="background-color: #ffffff; max-width: 650px; border: 1px solid ${PAL.hair};">${xmas ? `
+          <!-- Holiday ribbon (theme: holiday) -->
+          <tr>
+            <td style="padding: 0;">${ribbon(6)}</td>
+          </tr>` : ''}
 
           <!-- Masthead -->
           <tr>
@@ -444,7 +457,8 @@ function generateHTML(data) {
                   <td style="white-space: nowrap; padding: 0 14px; font-family: ${SANS}; font-size: 12px; font-weight: 600; color: ${PAL.soft}; letter-spacing: 1.6px;">${longDate.toUpperCase()} · ${data.time}</td>
                   <td width="50%" style="border-bottom: 1px solid ${PAL.gold}; font-size: 1px; line-height: 1px;">&nbsp;</td>
                 </tr>
-              </table>
+              </table>${xmas ? `
+              <div style="margin: 14px 0 0 0; font-family: ${SERIF}; font-style: italic; font-size: 17px; color: ${XMAS.cranberry};">&#10022; Holiday Edition &#10022;</div>` : ''}
             </td>
           </tr>
 
@@ -480,19 +494,22 @@ function generateHTML(data) {
           <tr>
             <td class="email-body" style="padding: 32px 40px 36px 40px;">
 
-              ${data.top_note && data.top_note.title ? `<!-- TOP NOTE (optional editorial line, added 2026-11-04) -->
+              ${tn.title ? `<!-- TOP NOTE (optional editorial line, added 2026-11-04; gallery, sign_off and the holiday theme 12/07/26) -->
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 0 0 26px 0;">
                 <tr>
-                  <td bgcolor="${PAL.ink}" style="background-color: ${PAL.ink}; padding: 22px 26px 14px 26px; border-top: 3px solid ${PAL.gold};">
-                    ${data.top_note.eyebrow ? `<div style="font-family: ${SANS}; font-size: 11px; font-weight: 700; letter-spacing: 2.2px; color: ${PAL.gold}; margin-bottom: 10px;">${String(data.top_note.eyebrow).toUpperCase()}</div>` : ''}
-                    <h2 style="margin: 0 0 12px 0; font-family: ${SERIF}; font-size: 23px; font-weight: 600; line-height: 1.3; color: #ffffff;">${data.top_note.title}</h2>
+                  <td bgcolor="${tnBg}" style="background-color: ${tnBg}; padding: 22px 26px 14px 26px; border-top: ${tnRule};">
+                    ${tn.eyebrow ? `<div style="font-family: ${SANS}; font-size: 11px; font-weight: 700; letter-spacing: 2.2px; color: ${tnAccent}; margin-bottom: 10px;">${String(tn.eyebrow).toUpperCase()}</div>` : ''}
+                    <h2 style="margin: 0 0 12px 0; font-family: ${SERIF}; font-size: 23px; font-weight: 600; line-height: 1.3; color: #ffffff;">${tn.title}</h2>
                     ${(() => {
-                      const blocks = String(data.top_note.body || '').split('\n\n').map(t => t.trim()).filter(Boolean).map(t => `<div style="font-family: ${SANS}; font-size: 15px; line-height: 1.6; color: #EDEAE2; margin-bottom: 10px;">${t}</div>`);
-                      const im = data.top_note.image;
-                      if (im && im.url) blocks.splice(Math.min(1, blocks.length), 0, `<a href="${im.url}" target="_blank" style="display: block; text-decoration: none; margin: 4px 0 12px 0;"><img src="${im.url}" alt="${im.alt || ''}" width="570" style="width: 100%; max-width: 570px; height: auto; display: block; border: 0;" /></a>`);
+                      const blocks = String(tn.body || '').split('\n\n').map(t => t.trim()).filter(Boolean).map(t => `<div style="font-family: ${SANS}; font-size: 15px; line-height: 1.6; color: ${tnBody}; margin-bottom: 10px;">${t}</div>`);
+                      const im = tn.image;
+                      const frame = xmas ? `border: 1px solid ${XMAS.frame};` : 'border: 0;';
+                      if (im && im.url) blocks.splice(Math.min(1, blocks.length), 0, `<a href="${im.url}" target="_blank" onclick="openLightbox(this.href); return false;" style="display: block; text-decoration: none; margin: 4px 0 12px 0;"><img src="${im.url}" alt="${im.alt || ''}" width="518" class="clickable-image" style="width: 100%; max-width: 518px; height: auto; display: block; ${frame}" /></a>`);
                       return blocks.join('');
                     })()}
-                    ${data.top_note.source ? `<div style="font-family: ${SANS}; font-size: 12px; color: ${PAL.cardLabel}; margin: 2px 0 6px 0;">${data.top_note.source}</div>` : ''}
+                    ${Array.isArray(tn.gallery) && tn.gallery.length ? `<div style="margin: 4px 0 4px 0;">${galleryHtml(tn.gallery, { maxWidth: 518, gap: 10, frame: xmas ? XMAS.frame : PAL.hair, lightbox: true })}</div>` : ''}
+                    ${tn.sign_off ? `${xmas ? ornament(tnAccent) : ''}<div style="font-family: ${SERIF}; font-style: italic; font-size: 17px; line-height: 1.45; color: ${tnAccent}; text-align: center; margin: 0 0 10px 0;">${tn.sign_off}</div>` : ''}
+                    ${tn.source ? `<div style="font-family: ${SANS}; font-size: 12px; color: ${PAL.cardLabel}; margin: 2px 0 6px 0;">${tn.source}</div>` : ''}
                   </td>
                 </tr>
               </table>` : ''}
@@ -631,12 +648,14 @@ function generateHTML(data) {
             <td style="padding: 0;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td bgcolor="${PAL.gold}" style="background-color: ${PAL.gold}; height: 2px; font-size: 1px; line-height: 1px;">&nbsp;</td>
+                  ${xmas ? `<td style="padding: 0;">${ribbon(4)}</td>` : `<td bgcolor="${PAL.gold}" style="background-color: ${PAL.gold}; height: 2px; font-size: 1px; line-height: 1px;">&nbsp;</td>`}
                 </tr>
               </table>
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${PAL.paper}" style="background-color: ${PAL.paper};">
                 <tr>
-                  <td align="center" style="padding: 28px 30px;">
+                  <td align="center" style="padding: 28px 30px;">${xmas ? `
+                    <p style="margin: 0 0 4px 0; font-family: ${SERIF}; font-style: italic; font-size: 19px; color: ${XMAS.cranberry};">Happy Holidays and a wonderful New Year</p>
+                    <p style="margin: 0 0 18px 0; font-family: ${SANS}; font-size: 12px; color: ${PAL.soft};">from all of us at REALTY EXPERTS®</p>` : ''}
                     <p style="margin: 0 0 4px 0; font-family: ${SERIF}; font-size: 17px; font-weight: 600; color: ${PAL.ink}; letter-spacing: 0.5px;">REALTY EXPERTS®</p>
                     <p style="margin: 0 0 10px 0; font-family: ${SERIF}; font-style: italic; color: ${PAL.soft}; font-size: 13px;">"Our Experience is the Difference"</p>
                     <p style="margin: 0 0 12px 0; font-family: ${SANS}; color: ${PAL.faint}; font-size: 12px; letter-spacing: 0.8px;">DAILY MARKET GLANCE · ${new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }).toUpperCase()}</p>

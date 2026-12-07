@@ -1,67 +1,85 @@
 {
-  "date": "12/04/26",
-  "time": "8:00 AM PT",
+  "date": "12/07/26",
+  "time": "10:00 AM PT",
   "real_estate": {
-    "rate_30year": "7.44%",
-    "rate_15year": "6.99%",
-    "homebuilder": "U.S. rents are barely back in the green. Ours never left.",
-    "commentary": "Mortgage News Daily's 30-year average eased to 7.44% on Thursday, down 0.01, with the 15-year at 6.99%. The softer jobs report pushed the 10-year lower Friday morning, which tends to help mortgage rates.\n\nU.S. apartment rents are back above last year's, barely: up 0.45% in November after turning positive in October, according to Apartment List (chart). Its own city numbers tell a different story here. Fremont rents are up 9.2% from a year ago to a median of $3,001, Union City and Milpitas about 10%, and Alameda County 11.2%. Hayward is the outlier at 3.4%.\n\nWhat this means for you: if you rent in the Tri-City area, your rent is rising far faster than the national headline, so compare the cost of owning with next year's renewal, not last year's lease. On today's $1,199,990 Fremont median with 20% down, 7.44% works out to about $6,673 a month in principal and interest.\n\nThe country got a 0.45% rent increase. Fremont got the 9.2% version.\n\n• Board wide: 2,042 listings across our 15 city table, counting active and in contract together, from 2,041 on Wednesday, with 125 coming soon and 117 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 535 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 537 on Wednesday. 464 are on the market and 71 are coming soon.\n• Fremont: 188 live, 142 active, 31 coming soon, 14 brand new and 1 back on market. The median on market list price is $1,199,990 at $761 a square foot, and the typical active listing has been out 44 days.\n• The rest of the ledger: Hayward 145, Milpitas 78, Newark 66, Union City 58.\n• Across all five cities the median is $999,999 at $668 a square foot. 233 homes are priced under a million, and 187 have been sitting 60 days or longer.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/rents-bayarea-120426.png",
-      "alt": "Two-panel bar chart of apartment rent change vs a year earlier. United States: -0.42% in September, +0.02% in October, +0.45% in November 2026. November locally: Alameda County +11.2%, Milpitas +10.0%, Union City +10.0%, Santa Clara County +9.6%, Fremont +9.2%, San Jose +8.8%, Hayward +3.4%.",
-      "caption": "Apartment List's November data, national and local. Newark is not in its city file.",
-      "source": "Apartment List rent estimates, November 2026 (released December 1, 2026)"
-    }
+    "rate_30year": "7.37%",
+    "rate_15year": "6.96%",
+    "homebuilder": "Mortgage rates eased to 7.37% after Friday’s jobs report.",
+    "commentary": "Mortgage News Daily’s 30-year average fell to 7.37% on Friday, down 0.07, with the 15-year at 6.96%, down 0.03. On today’s $1,199,000 Fremont median with 20% down, 7.37% works out to about $6,622 a month in principal and interest.\n\nNot a big gift from the bond market, but we’ll take it.\n\n• Board wide: 2,017 listings across our 15 city table, counting active and in contract together, from 2,042 on Friday, with 128 coming soon and 136 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 532 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 535 on Friday. 462 are on the market and 70 are coming soon.\n• Fremont: 185 live, 135 active, 32 coming soon, 17 brand new and 1 back on market. The median on market list price is $1,199,000 at $759 a square foot, and the typical active listing has been out 47 days.\n• The rest of the ledger: Hayward 148, Milpitas 76, Newark 65, Union City 58.\n• Across all five cities the median is $999,888 at $668 a square foot. 235 homes are priced under a million, and 195 have been sitting 60 days or longer."
   },
   "stocks": {
-    "sp500": "7,405.98 (+0.06%)",
-    "dow": "51,156.87 (-0.20%)",
-    "nasdaq": "24,773.02 (+0.34%)",
-    "note": "Cards are Thursday's close against Wednesday's (there was no report Thursday). Friday prices in the text are as of 8:00 AM PT.",
-    "news": "Nvidia had a hard week in Washington and a worse Friday morning. On Thursday, CEO Jensen Huang told the Senate Banking Committee he believes computers carrying Nvidia chips are being smuggled into China, the first time he has said so publicly, and blamed companies far down the supply chain. Senators said they want to subpoena Nvidia's board.\n\nThe stock slipped 0.76% Thursday, then fell 8.8% to about $137 by 8:00 AM PT Friday. Two reports hit at once: Semafor said Nvidia may be late with its quarterly SEC report, which is due Friday, and the Wall Street Journal said OpenAI's revenue run rate stalled at $50 billion. Nvidia had not filed anything about a delay as of Friday morning. The Nasdaq was down 2.4%.\n\nSnowflake is the other side of the AI trade (chart). Its product revenue grew 45% from a year ago to $1.68 billion in the quarter ended October 31, its fourth straight quarter of faster growth. It guided to 40% to 41% for this quarter; the stock fell 5.1% Thursday and was up 4.6% Friday morning.\n\nChips had a bad week. Data had a good quarter.",
+    "sp500": "7,297.07 (-1.47%)",
+    "dow": "50,760.79 (-0.77%)",
+    "nasdaq": "24,186.78 (-2.37%)",
+    "note": "Cards are Friday’s close against Thursday’s. Monday prices in the text are as of 10:00 AM PT.",
+    "news": "Nvidia fell 7.81% Friday to $138.81, and after the close it filed a notice with the SEC that its quarterly report will be late. The stock was down another 6.8% near $129 at 10:00 AM PT Monday, with the S&P 500 down 1.3% and the Nasdaq down 1.9%.\n\nCNBC’s new rankings put Ferrari’s Formula 1 team at $10 billion, the most valuable on the grid, and the average team at $5.4 billion (chart). Recent stake sales valued Mercedes and McLaren at $6 billion each and Aston Martin at $4.75 billion. Ferrari (RACE) shares rose 1.27% Friday.\n\nChip stocks made the naughty list. Ferrari made the podium.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/snowflake-growth-120426.png",
-      "alt": "Line chart of Snowflake product revenue growth vs a year earlier by fiscal quarter end: 29% (Oct 2025), 30% (Jan 2026), 34% (Apr 2026), 37% (Jul 2026) and 45% (Oct 2026), with guidance of 40% to 41% for the quarter ending January 2027.",
-      "caption": "Product revenue reached $1.68 billion last quarter, up from $1.16 billion a year earlier.",
-      "source": "Snowflake quarterly earnings releases (SEC Form 8-K)"
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/f1-team-values-120726.png",
+      "alt": "Bar chart of Formula 1 team values: Ferrari $10 billion (CNBC estimate, November 2026), Mercedes $6 billion (5% stake sale, November 2025), McLaren $6 billion (stake sale, September 2025), Aston Martin $4.75 billion (18% stake sale, August 2026), with the CNBC average of all 11 teams, $5.4 billion, marked.",
+      "caption": "Ferrari’s $10 billion and the $5.4 billion average are CNBC estimates; the other three are the prices in each team’s latest reported stake sale.",
+      "source": "Source: CNBC, Official Formula 1 Team Valuations 2026 (December 4, 2026)."
     }
   },
   "economy": {
-    "us10year": "5.08% (+0.01%)",
-    "gold": "$3,743.80 (+2.52%)",
-    "silver": "$45.93 (+3.82%)",
-    "wti": "$92.94 (-2.51%)",
+    "us10year": "5.02% (-0.05%)",
+    "gold": "$3,756.40 (+0.34%)",
+    "silver": "$45.68 (-0.53%)",
+    "wti": "$91.63 (-1.41%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is Treasury's Thursday yield against Wednesday's. Gold and silver are Thursday's December COMEX settlements, and Brent is Thursday's ICE settlement of the February contract.",
-    "commentary": "Employers cut 6,000 jobs in November, the Bureau of Labor Statistics reported Friday, against forecasts near 80,000. Unemployment slipped to 4.0% from 4.1%, partly because 178,000 people left the labor force.\n\nBond yields fell on the news. The 10-year Treasury, the yield mortgage rates follow, was near 5.00% at 8:00 AM PT after closing Thursday at 5.08%.\n\nGold rose 2.52% to $3,743.80 Thursday and silver 3.82% to $45.93; Market Briefs showed gold down, using an overnight price. Brent's February contract settled at $92.94, down 2.51%, and was lower again Friday.\n\nBad news for job seekers. Decent news for borrowers."
-  },
-  "crypto": {
-    "btc": "$51,119 (-6.46%)",
-    "eth": "$1,557.28 (-3.53%)",
-    "xrp": "$0.80 (-9.99%)",
-    "commentary": "Bitcoin was near $51,119 at 8:00 AM PT, down 6.46% over 24 hours on CoinGecko (chart). Thursday's close of $52,985 was its lowest since February 2024 and left it down 40% for the year. Market Briefs tied the selling to worries that quantum computers could someday break bitcoin's encryption; nobody has shown they can. Strategy (MSTR), the biggest corporate holder, fell 15.49% Thursday.\n\nEther was near $1,557.28 (-3.53%) and XRP near $0.80 (-9.99%).\n\nForty percent off, and still no line at the register.",
+    "note": "The 10-Year is Friday’s market close against Thursday’s; Treasury had not posted Friday’s yield by Monday morning. Gold and silver are Friday’s December COMEX settlements, and Brent is Friday’s ICE settlement of the February contract.",
+    "commentary": "Employers cut 6,000 jobs in November, and leisure and hospitality took the biggest hit, down 31,000 (chart). Health care added 17,000 and manufacturing 13,000.\n\nThe 10-year Treasury closed Friday at 5.02%, down 0.05; Market Briefs showed it up 0.01. The Fed meets Tuesday and Wednesday.\n\nGold rose 0.34% to $3,756.40 Friday and silver slipped 0.53% to $45.68. Brent’s February contract settled at $91.63, down 1.41%.\n\nFewer hands on deck for the holiday rush.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/btc-2026-ytd-120426.png",
-      "alt": "Line chart of the bitcoin price in 2026, from $88,684 on January 1 to a high of $97,044 on January 14 and down to $52,985 on December 3, down 40% for the year.",
-      "caption": "December 3 was bitcoin's lowest daily close since February 2024.",
-      "source": "Coin Metrics Community Data (daily bitcoin reference rate, U.S. dollars)"
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/jobs-sector-120726.png",
+      "alt": "Horizontal bar chart of the change in U.S. payroll jobs from October to November 2026 by industry: health care up 17,000, manufacturing up 13,000, financial activities down 5,000, retail trade down 6,000, government down 12,000, transportation and warehousing down 13,000, leisure and hospitality down 31,000. All industries together: down 6,000.",
+      "caption": "November payroll changes by industry, selected sectors. All industries together lost 6,000 jobs.",
+      "source": "Source: U.S. Bureau of Labor Statistics, Employment Situation (December 4, 2026), preliminary."
     }
   },
+  "crypto": {
+    "btc": "$47,335 (+2.02%)",
+    "eth": "$1,452.43 (+0.90%)",
+    "xrp": "$0.79 (+2.18%)",
+    "commentary": "Bitcoin slid near $41,000 early Saturday, its lowest level since early 2024, then bounced to about $47,335 by Monday morning, up 2.02% over 24 hours. Ether was near $1,452 and XRP near $0.79.\n\nDown the chimney Saturday, back up by Monday.",
+    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 9:56 AM PT."
+  },
   "sources": [
-    "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-    "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q",
-    "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
-    "https://www.apartmentlist.com/research/national-rent-data",
-    "https://www.apartmentlist.com/research/category/data-rent-estimates",
+    "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
     "https://www.bls.gov/news.release/empsit.nr0.htm",
-    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=NT%2010-Q",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
+    "https://www.cnbc.com/quotes/US10Y",
     "https://www.cnbc.com/quotes/.SPX",
     "https://www.cnbc.com/quotes/@LCO.1",
-    "https://charts.coinmetrics.io/",
-    "https://www.coingecko.com/en/coins/bitcoin"
+    "https://www.coingecko.com/en/coins/bitcoin",
+    "https://charts.coinmetrics.io/"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/6e757a44-9300-4275-ad19-0dfcd0cabf0a",
-  "qr_code_path": "note-qr-6e757a44.png"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/6d4fc190-6985-432e-85ad-d5ca48ac0aaa",
+  "qr_code_path": "note-qr-6d4fc190.png",
+  "theme": "holiday",
+  "top_note": {
+    "eyebrow": "REALTY EXPERTS® Holiday Party 2026",
+    "title": "A night that felt like family",
+    "body": "Thank you to our staff, especially Billi and Felicia, and the rest of the team, who decorated, planned every detail and made Saturday evening happen. It was absolutely wonderful.\n\nThe music was great, the food was great, and the people were even better. The whole evening felt warm, like one big family, and Santa even made time for the photo booth. We really had a great time.",
+    "image": {
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-card.jpg",
+      "alt": "REALTY EXPERTS Holiday Party 2026 photo booth card: three frames of two guests with Santa against a gold sequin backdrop, beside the REALTY EXPERTS logo and the words Holiday Party 2026"
+    },
+    "gallery": [
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-group.jpg",
+        "wide": true,
+        "alt": "Seven guests in festive glasses and antlers posing together in front of the gold sequin photo booth backdrop"
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-santa1.jpg",
+        "alt": "Two guests posing with Santa in front of the gold sequin photo booth backdrop"
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-santa2.jpg",
+        "alt": "A guest in Christmas tree glasses posing with Santa in front of the gold sequin backdrop"
+      }
+    ],
+    "sign_off": "Happy Holidays, everyone."
+  }
 }
