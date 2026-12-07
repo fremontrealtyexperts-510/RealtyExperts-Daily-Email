@@ -203,14 +203,16 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 w=os.environ['SL']; tok=os.environ['TOK']
 day=datetime.strptime(w,'%m/%d/%y').replace(tzinfo=ZoneInfo('America/Los_Angeles'))
-u='https://graph.microsoft.com/v1.0/me/messages?\$top=250&\$select=subject,receivedDateTime,bodyPreview&\$orderby=receivedDateTime%20desc'
+u='https://graph.microsoft.com/v1.0/me/messages?\$top=250&\$select=subject,receivedDateTime,bodyPreview,isDraft&\$orderby=receivedDateTime%20desc'
 v=[]
 for _ in range(12):
     d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'Authorization':'Bearer '+tok}),timeout=30))
     v+=d.get('value',[])
     u=d.get('@odata.nextLink')
     if not u or not v or datetime.fromisoformat(v[-1]['receivedDateTime'].replace('Z','+00:00'))<day: break
-mail=[m for m in v if 'At a Glance' in (m.get('subject') or '') and w in (m.get('subject') or '') and 'Agent Hub' not in (m.get('subject') or '')]
+# a DRAFT is not a sent email: /me/messages spans every folder, Drafts included (12/07/26,
+# the day's email was left in Drafts on Harv's word and this line passed anyway)
+mail=[m for m in v if 'At a Glance' in (m.get('subject') or '') and w in (m.get('subject') or '') and 'Agent Hub' not in (m.get('subject') or '') and not m.get('isDraft')]
 conf=[m for m in v if 'Agent Hub' in (m.get('subject') or '') and w in (m.get('subject') or '') and 'Confirmation' in (m.get('subject') or '')]
 # bounce notices; the sender bounces too on a rejected batch (its To: line), and it is not an agent
 ndr=[m for m in v if (m.get('subject') or '').strip().lower().startswith('undeliverable:') and '[Agent Hub]' in (m.get('subject') or '') and w in (m.get('subject') or '')]
