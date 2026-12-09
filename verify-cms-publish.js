@@ -197,18 +197,28 @@ function httpHead(url) {
   });
 }
 
+// Since 12/07/26 InCom lists the agent profile picture (/files/agent_profile_pics/) as an
+// og:image FIRST on every content page, so read ALL og:image tags and look for ours.
 async function shareImage(html, label, short) {
-  const og = (html.match(/<meta property="og:image" content="([^"]*)"/i) || [])[1];
-  if (!og) return { ok: true, line: 'share image: none (no picture in this day\'s body, nothing to share)' };
+  const all = [...html.matchAll(/<meta property="og:image" content="([^"]*)"/gi)].map((m) => m[1]);
+  if (!all.length) return { ok: true, line: 'share image: none (no picture in this day\'s body, nothing to share)' };
   const fix = label === 'LANDING'
     ? 'node post-to-incom.js --landing-only (today, after the blog is fixed)'
     : `node edit-incom-node.js --share-image-only --date ${short.slice(0, 2)}/${short.slice(2, 4)}/${short.slice(4, 6)}`;
-  if (!/^https:\/\/www\.harvrealtor\.com\/files\/blog\/\d+\/\d+\.(?:jpe?g|png|gif)$/i.test(og)) {
-    return { ok: false, line: `share image: BROKEN og:image ${og} (fix: ${fix})` };
+  const ours = /^https:\/\/www\.harvrealtor\.com\/files\/blog\/\d+\/\d+\.(?:jpe?g|png|gif)$/i;
+  const profile = /^https:\/\/www\.harvrealtor\.com\/files\/agent_profile_pics\//i;
+  const og = all.find((u) => ours.test(u));
+  if (!og) {
+    const other = all.find((u) => !profile.test(u));
+    return other
+      ? { ok: false, line: `share image: BROKEN og:image ${other} (fix: ${fix})` }
+      : { ok: true, line: 'share image: none (no picture in this day\'s body; only the profile picture)' };
   }
+  const path = (u) => u.replace(/^https?:\/\/[^/]+/, '');
+  const note = og === all[0] ? '' : `; InCom lists ${path(all[0])} first`;
   const r = await httpHead(og);
   return r.status === 200 && /^image\//i.test(r.type)
-    ? { ok: true, line: `share image: OK (${og.replace(/^https?:\/\/[^/]+/, '')})` }
+    ? { ok: true, line: `share image: OK (${path(og)}${note})` }
     : { ok: false, line: `share image: ${og} answers ${r.status} ${r.type} (fix: ${fix})` };
 }
 

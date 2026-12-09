@@ -148,17 +148,27 @@ fi
 # "https://www.harvrealtor.comhttps://..." and no link preview can load it.
 # post-to-incom.js hosts that picture on harvrealtor.com (lib/incom-share-image.js).
 # No og:image at all means no picture in that day's body: nothing to share, not a fail.
+# Since 12/07/26 InCom also lists the agent profile picture (/files/agent_profile_pics/)
+# as an og:image, FIRST, on every content page. So read ALL og:image tags: pass when
+# ours (/files/blog/N/N.jpg) is among them and loads, note when it is not first, and
+# treat the profile picture alone as "no picture in the body".
 # The landing is a singleton, so it is checked on its own day only.
 share_check() {  # $1 label, $2 page HTML
-  local og ct
-  og=$(grep -oE '<meta property="og:image" content="[^"]*"' <<<"$2" | head -1 | sed -E 's/.*content="([^"]*)"/\1/')
-  if [ -z "$og" ]; then ok "$1" "none (no picture in the body)"; return; fi
-  if [[ "$og" =~ ^https://www\.harvrealtor\.com/files/blog/[0-9]+/[0-9]+\.(jpe?g|png|gif)$ ]]; then
+  local all og ct first others
+  all=$(grep -oE '<meta property="og:image" content="[^"]*"' <<<"$2" | sed -E 's/.*content="([^"]*)"/\1/')
+  if [ -z "$all" ]; then ok "$1" "none (no picture in the body)"; return; fi
+  first=$(head -1 <<<"$all")
+  og=$(grep -E '^https://www\.harvrealtor\.com/files/blog/[0-9]+/[0-9]+\.(jpe?g|png|gif)$' <<<"$all" | head -1)
+  if [ -n "$og" ]; then
     ct=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' "$og")
-    if [[ "$ct" == "200 image/"* ]]; then ok "$1" "${og#"$CMS"}"; else bad "$1" "$og answers $ct"; fi
-  else
-    bad "$1" "broken: $og"
+    if [[ "$ct" != "200 image/"* ]]; then bad "$1" "$og answers $ct"; return; fi
+    if [ "$og" = "$first" ]; then ok "$1" "${og#"$CMS"}"
+    else ok "$1" "${og#"$CMS"} (InCom lists ${first#"$CMS"} first)"; fi
+    return
   fi
+  others=$(grep -vE '^https://www\.harvrealtor\.com/files/agent_profile_pics/' <<<"$all" | head -1)
+  if [ -z "$others" ]; then ok "$1" "none (no picture in the body; only the profile picture)"
+  else bad "$1" "broken: $others"; fi
 }
 YMD="${D:4:2}${D:0:2}${D:2:2}"
 if [[ "$YMD" > "261025" ]]; then
