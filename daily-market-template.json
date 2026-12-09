@@ -1,85 +1,66 @@
 {
-  "date": "12/07/26",
-  "time": "10:00 AM PT",
+  "date": "12/09/26",
+  "time": "10:10 AM PT",
   "real_estate": {
-    "rate_30year": "7.37%",
-    "rate_15year": "6.96%",
-    "homebuilder": "Mortgage rates eased to 7.37% after Friday’s jobs report.",
-    "commentary": "Mortgage News Daily’s 30-year average fell to 7.37% on Friday, down 0.07, with the 15-year at 6.96%, down 0.03. On today’s $1,199,000 Fremont median with 20% down, 7.37% works out to about $6,622 a month in principal and interest.\n\nNot a big gift from the bond market, but we’ll take it.\n\n• Board wide: 2,017 listings across our 15 city table, counting active and in contract together, from 2,042 on Friday, with 128 coming soon and 136 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 532 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 535 on Friday. 462 are on the market and 70 are coming soon.\n• Fremont: 185 live, 135 active, 32 coming soon, 17 brand new and 1 back on market. The median on market list price is $1,199,000 at $759 a square foot, and the typical active listing has been out 47 days.\n• The rest of the ledger: Hayward 148, Milpitas 76, Newark 65, Union City 58.\n• Across all five cities the median is $999,888 at $668 a square foot. 235 homes are priced under a million, and 195 have been sitting 60 days or longer."
-  },
-  "stocks": {
-    "sp500": "7,297.07 (-1.47%)",
-    "dow": "50,760.79 (-0.77%)",
-    "nasdaq": "24,186.78 (-2.37%)",
-    "note": "Cards are Friday’s close against Thursday’s. Monday prices in the text are as of 10:00 AM PT.",
-    "news": "Nvidia fell 7.81% Friday to $138.81, and after the close it filed a notice with the SEC that its quarterly report will be late. The stock was down another 6.8% near $129 at 10:00 AM PT Monday, with the S&P 500 down 1.3% and the Nasdaq down 1.9%.\n\nCNBC’s new rankings put Ferrari’s Formula 1 team at $10 billion, the most valuable on the grid, and the average team at $5.4 billion (chart). Recent stake sales valued Mercedes and McLaren at $6 billion each and Aston Martin at $4.75 billion. Ferrari (RACE) shares rose 1.27% Friday.\n\nChip stocks made the naughty list. Ferrari made the podium.",
+    "rate_30year": "7.35%",
+    "rate_15year": "6.95%",
+    "homebuilder": "Mortgage rates held at 7.35% ahead of the Fed’s decision today.",
+    "commentary": "Mortgage News Daily’s 30-year average held at 7.35% Tuesday, with the 15-year at 6.95%. On today’s $1,185,000 Fremont median with 20% down, 7.35% works out to about $6,531 a month in principal and interest.\n\nBanks expect cities and states to sell more municipal bonds in 2027 than the $570 billion sold so far this year (chart). Those bonds pay for schools, roads and utilities, and homeowners often repay them through property taxes. Luxury builder Toll Brothers fell 5.48% Tuesday after a weaker quarter and a softer outlook.\n\nThe roads get fixed. The bill comes with the tax statement.\n\n• Board wide: 1,932 listings across our 15 city table, counting active and in contract together, from 2,017 on Monday, with 128 coming soon and 102 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 514 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 532 on Monday. 444 are on the market and 70 are coming soon.\n• Fremont: 177 live, 136 active, 30 coming soon, 10 brand new and 1 back on market. The median on market list price is $1,185,000 at $751 a square foot, and the typical active listing has been out 48 days.\n• The rest of the ledger: Hayward 145, Milpitas 74, Newark 64, Union City 54.\n• Across all five cities the median is $999,888 at $667 a square foot. 227 homes are priced under a million, and 192 have been sitting 60 days or longer.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/f1-team-values-120726.png",
-      "alt": "Bar chart of Formula 1 team values: Ferrari $10 billion (CNBC estimate, November 2026), Mercedes $6 billion (5% stake sale, November 2025), McLaren $6 billion (stake sale, September 2025), Aston Martin $4.75 billion (18% stake sale, August 2026), with the CNBC average of all 11 teams, $5.4 billion, marked.",
-      "caption": "Ferrari’s $10 billion and the $5.4 billion average are CNBC estimates; the other three are the prices in each team’s latest reported stake sale.",
-      "source": "Source: CNBC, Official Formula 1 Team Valuations 2026 (December 4, 2026)."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/muni-2027-120926.png",
+      "alt": "Chart of bank forecasts for 2027 municipal bond sales: Bank of America $650 billion, J.P. Morgan $590 billion, Barclays $580 billion to $600 billion, against $570 billion sold so far in 2026.",
+      "caption": "Every forecast tops the $570 billion sold so far in 2026.",
+      "source": "Sources: Bank of America Municipals Weekly (Oct. 23, 2026); Barclays via Bloomberg (Nov. 19, 2026); J.P. Morgan as reported Dec. 8, 2026; 2026 total through Dec. 8 from Bloomberg data."
     }
   },
+  "stocks": {
+    "sp500": "7,257.08 (+0.48%)",
+    "dow": "50,738.80 (+0.63%)",
+    "nasdaq": "24,026.11 (+0.84%)",
+    "note": "Cards are Tuesday’s close against Monday’s. Wednesday trading had just opened when this was written.",
+    "news": "Tesla and SpaceX called off their merger Monday after failing to agree on a price, and both told the SEC their special committees were dissolved. Elon Musk runs both companies. Tesla fell 10.36% Monday to $368.12 and another 0.93% Tuesday to $364.70.\n\nStocks bounced Tuesday, with the Nasdaq up 0.84%, ahead of the Fed’s rate decision at 11:00 AM PT today.\n\nTurns out even Elon can’t close a deal with Elon."
+  },
   "economy": {
-    "us10year": "5.02% (-0.05%)",
-    "gold": "$3,756.40 (+0.34%)",
-    "silver": "$45.68 (-0.53%)",
-    "wti": "$91.63 (-1.41%)",
+    "us10year": "5.01% (0.00%)",
+    "gold": "$3,771.10 (+0.34%)",
+    "silver": "$44.92 (+0.65%)",
+    "wti": "$90.75 (+0.96%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is Friday’s market close against Thursday’s; Treasury had not posted Friday’s yield by Monday morning. Gold and silver are Friday’s December COMEX settlements, and Brent is Friday’s ICE settlement of the February contract.",
-    "commentary": "Employers cut 6,000 jobs in November, and leisure and hospitality took the biggest hit, down 31,000 (chart). Health care added 17,000 and manufacturing 13,000.\n\nThe 10-year Treasury closed Friday at 5.02%, down 0.05; Market Briefs showed it up 0.01. The Fed meets Tuesday and Wednesday.\n\nGold rose 0.34% to $3,756.40 Friday and silver slipped 0.53% to $45.68. Brent’s February contract settled at $91.63, down 1.41%.\n\nFewer hands on deck for the holiday rush.",
+    "note": "The 10-Year is Treasury’s Tuesday yield, unchanged from Monday. Gold and silver are Tuesday’s December COMEX settlements, and Brent is Tuesday’s ICE settlement of the February contract.",
+    "commentary": "The government now expects regular gas to average $3.52 a gallon nationally in 2027, down from $3.84 this year and below the $3.73 it forecast a month ago (chart). San Francisco drivers have averaged $5.43 a gallon in EIA’s weekly survey this year, about $1.57 more than the nation.\n\nThe 10-year Treasury yield held at 5.01% Tuesday; Market Briefs showed it down 0.01. The Fed announces its rate decision at 11:00 AM PT today.\n\nGold rose 0.34% to $3,771.10 and silver 0.65% to $44.92. Brent’s February contract settled at $90.75, up 0.96%; the newsletter had it up 0.22%.\n\nCheaper gas next year. The Bay Area discount is not included.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/jobs-sector-120726.png",
-      "alt": "Horizontal bar chart of the change in U.S. payroll jobs from October to November 2026 by industry: health care up 17,000, manufacturing up 13,000, financial activities down 5,000, retail trade down 6,000, government down 12,000, transportation and warehousing down 13,000, leisure and hospitality down 31,000. All industries together: down 6,000.",
-      "caption": "November payroll changes by industry, selected sectors. All industries together lost 6,000 jobs.",
-      "source": "Source: U.S. Bureau of Labor Statistics, Employment Situation (December 4, 2026), preliminary."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/gas-outlook-120926.png",
+      "alt": "Bar chart of the average price of regular gas by year. United States: $3.95 in 2022, $3.52 in 2023, $3.30 in 2024, $3.10 in 2025, $3.84 estimated for 2026 and $3.52 forecast for 2027. San Francisco: $5.41, $4.77, $4.65, $4.49 and $5.43 for 2022 to 2026.",
+      "caption": "EIA expects gas to ease in 2027. San Francisco has paid well over a dollar more than the nation every year.",
+      "source": "Source: U.S. Energy Information Administration, Short-Term Energy Outlook (December 2026) and weekly retail gasoline prices. San Francisco 2026 is the average of weekly prices through Dec. 7."
     }
   },
   "crypto": {
-    "btc": "$47,335 (+2.02%)",
-    "eth": "$1,452.43 (+0.90%)",
-    "xrp": "$0.79 (+2.18%)",
-    "commentary": "Bitcoin slid near $41,000 early Saturday, its lowest level since early 2024, then bounced to about $47,335 by Monday morning, up 2.02% over 24 hours. Ether was near $1,452 and XRP near $0.79.\n\nDown the chimney Saturday, back up by Monday.",
-    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 9:56 AM PT."
+    "btc": "$50,909 (+7.54%)",
+    "eth": "$1,511.27 (+5.21%)",
+    "xrp": "$0.81 (+1.68%)",
+    "commentary": "Strategy, Michael Saylor’s company, owns 853,000 bitcoin at an average cost of $75,409 each, according to its December 7 SEC filing (chart). At Tuesday’s daily close of $47,362, that stake was worth about $40.4 billion, roughly $23.9 billion less than it paid. The newsletter said more than $24 billion.\n\nBitcoin jumped to about $50,909 Wednesday morning, up 7.54% over 24 hours, still about 60% below its October 2025 record.\n\nA good morning. Not quite a good year.",
+    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 10:06 AM PT.",
+    "feature_image": {
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/strategy-btc-120926.png",
+      "alt": "Bar chart: bitcoin all-time high $126.1K on October 6, 2025; Strategy average cost $75.4K per bitcoin; bitcoin at $47.4K at the December 8, 2026 daily close.",
+      "caption": "Strategy paid an average of $75,409 per bitcoin. Tuesday’s close was $47,362.",
+      "source": "Sources: Strategy Form 8-K (Dec. 7, 2026), CoinGecko, Coin Metrics."
+    }
   },
   "sources": [
-    "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-    "https://www.bls.gov/news.release/empsit.nr0.htm",
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=NT%2010-Q",
-    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/",
+    "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf",
+    "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_Y05SF_DPG&f=W",
+    "https://www.advisorperspectives.com/articles/2026/11/19/barclays-sees-2027-muni-supply-reaching-600-billion",
+    "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
     "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
-    "https://www.cnbc.com/quotes/US10Y",
-    "https://www.cnbc.com/quotes/.SPX",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "https://www.cnbc.com/quotes/@LCO.1",
     "https://www.coingecko.com/en/coins/bitcoin",
     "https://charts.coinmetrics.io/"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/6d4fc190-6985-432e-85ad-d5ca48ac0aaa",
-  "qr_code_path": "note-qr-6d4fc190.png",
-  "theme": "holiday",
-  "top_note": {
-    "eyebrow": "REALTY EXPERTS® Holiday Party 2026",
-    "title": "A night that felt like family",
-    "body": "Thank you to our staff, especially Billi and Felicia, and the rest of the team, who decorated, planned every detail and made Saturday evening happen. It was absolutely wonderful.\n\nThe music was great, the food was great, and the people were even better. The whole evening felt warm, like one big family, and Santa even made time for the photo booth. We really had a great time.",
-    "image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-card.jpg",
-      "alt": "REALTY EXPERTS Holiday Party 2026 photo booth card: three frames of two guests with Santa against a gold sequin backdrop, beside the REALTY EXPERTS logo and the words Holiday Party 2026"
-    },
-    "gallery": [
-      {
-        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-group.jpg",
-        "wide": true,
-        "alt": "Seven guests in festive glasses and antlers posing together in front of the gold sequin photo booth backdrop"
-      },
-      {
-        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-santa1.jpg",
-        "alt": "Two guests posing with Santa in front of the gold sequin photo booth backdrop"
-      },
-      {
-        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/re-holiday-party-120726-santa2.jpg",
-        "alt": "A guest in Christmas tree glasses posing with Santa in front of the gold sequin backdrop"
-      }
-    ],
-    "sign_off": "Happy Holidays, everyone."
-  }
+  "agent_hub_link": "https://teamrealtyexperts.com/share/a9c25c76-2e31-46a3-a06e-0dad9c628944",
+  "qr_code_path": "note-qr-a9c25c76.png"
 }
