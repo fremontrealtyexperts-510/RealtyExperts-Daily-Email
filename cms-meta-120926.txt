@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/09/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/09/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 9, 2026: mortgage rates held at 7.35% on Fed day, Tesla and SpaceX called off their merger, EIA sees gas easing to $3.52 in 2027 while San Francisco pays more, banks expect record muni borrowing, and Strategy’s bitcoin sits below cost.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+mortgage rates, Mortgage News Daily, Tesla, SpaceX, merger, gas prices, EIA, San Francisco gas, municipal bonds, property taxes, Toll Brothers, Strategy, bitcoin, Federal Reserve, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
