@@ -44,24 +44,34 @@ function decodeExp(token) {
   }
 }
 
+// Only the status code matters here (401/403 = renew). The old ping was
+// `GET notes-api?limit=1`, but the server ignores `limit` and that call sent
+// back EVERY note in full (7.8 MB, about 3 s, Dec 2026). `list-summaries`
+// (Agent Hub, Dec 9, 2026) checks the token the same way, answers 401 for a
+// bad or missing one, and sends short previews instead (about 50 KB gzipped;
+// the body is thrown away, so it is never decompressed).
 function pingNotesApi(token) {
+  const body = JSON.stringify({ action: 'list-summaries' });
   return new Promise((resolve) => {
     const req = https.request({
       hostname: SUPABASE_HOST,
-      path: '/functions/v1/notes-api?limit=1',
-      method: 'GET',
+      path: '/functions/v1/notes-api',
+      method: 'POST',
       headers: {
         'x-session-token': token,
         'apikey': SUPABASE_ANON_KEY,
         'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
         'Origin': 'https://teamrealtyexperts.com',
+        'Content-Type': 'application/json',
+        'Content-Length': Buffer.byteLength(body),
+        'Accept-Encoding': 'gzip',
       },
     }, (res) => {
       res.on('data', () => {});
       res.on('end', () => resolve(res.statusCode));
     });
     req.on('error', () => resolve(0));
-    req.end();
+    req.end(body);
   });
 }
 
