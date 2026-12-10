@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/10/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/10/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 10, 2026: existing-home sales fell to their slowest pace since 2010, local homes in contract are down 17% from a year ago, realtor.com sees Bay Area prices up 8.6% in 2027, the Fed raised rates, and stocks fell 3% while Broadcom rose.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+existing-home sales, NAR, home sales 2010 low, pending sales, realtor.com 2027 forecast, San Francisco Oakland Fremont, mortgage rates, Mortgage News Daily, Federal Reserve rate hike, CPI, Broadcom, Nvidia, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent, bitcoin
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
