@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 // Bay East MLS Rule 12.9 notice for the footer (zero dependency module, added 09/28/26).
 const { mlsNoticeHtml } = require('./lib/mls-notice');
+const { reportTitle } = require('./lib/report-title');
 // Optional seasonal look + top_note photo gallery (zero dependency, added 12/07/26).
 // Inert unless daily-market-template.json sets "theme" or top_note.gallery.
 const { XMAS, isHolidayTheme, ribbon, galleryHtml, ornament } = require('./lib/holiday-theme');
@@ -320,7 +321,7 @@ function generateHTML(data) {
   const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   const pageUrl = `${githubBaseUrl}/${htmlFileName}`;
   const ogImage = `https://raw.githubusercontent.com/fremontrealtyexperts-510/RealtyExperts-Daily-Email/main/RE-Daily-1-${dateForFile}.png`;
-  const pageTitle = `"At a Glance" Local Housing STATS and News ${data.date}`;
+  const pageTitle = reportTitle(data);
   const metricBits = [
     data.real_estate && data.real_estate.rate_30year ? `30-year ${data.real_estate.rate_30year}` : '',
     data.real_estate && data.real_estate.rate_15year ? `15-year ${data.real_estate.rate_15year}` : '',
@@ -739,5 +740,5 @@ const outputFile = `daily-market-glance-${dateForFile}.html`;
 
 fs.writeFileSync(outputFile, html);
 console.log(`✅ Generated: ${outputFile}`);
-console.log(`📧 Subject: "At a Glance" Local Housing STATS and News ${data.date}`);
+console.log(`📧 Subject: ${reportTitle(data)}`);
 console.log(`🌐 Web View: https://fremontrealtyexperts-510.github.io/RealtyExperts-Daily-Email/${outputFile}`);
