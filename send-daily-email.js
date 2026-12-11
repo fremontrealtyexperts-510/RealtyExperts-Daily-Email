@@ -15,6 +15,7 @@ const https = require('https');
 const { TEMPLATE_PATH, GITHUB_RAW_BASE, GITHUB_PAGES_BASE } = require('./lib/config');
 const { buildResponsiveBody } = require('./lib/html-builders');
 const { getValidAccessToken } = require('./lib/ms365');
+const { reportTitle } = require('./lib/report-title');
 
 const TO = ['harvrealtor@outlook.com', 'chuck@realtyexperts.com'];
 const DRY = process.argv.includes('--dry-run');
@@ -47,7 +48,7 @@ function post(url, token, payload) {
   const img1Url = `${GITHUB_RAW_BASE}/RE-Daily-1-${dateForFile}.png`;
   const img2Url = `${GITHUB_RAW_BASE}/RE-Daily-2-${dateForFile}.png`;
 
-  const subject = `"At a Glance" Local Housing STATS and News ${data.date}`;
+  const subject = reportTitle(data);
   const html = buildResponsiveBody(data, emailUrl, img1Url, img2Url);
 
   console.log(`Subject: ${subject}`);

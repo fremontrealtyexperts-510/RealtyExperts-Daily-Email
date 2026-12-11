@@ -1,4 +1,5 @@
 const { GITHUB_RAW_BASE, GITHUB_PAGES_BASE } = require('../lib/config');
+const { reportTitle } = require('../lib/report-title');
 
 /**
  * Meridian placeholder body for the INITIAL note create.
@@ -35,7 +36,8 @@ function buildPost(data) {
   // Straight ASCII quotes only. Smart quotes (“ ”) trip an RFC 2047
   // encoding bug in the Supabase notes-api notification function and produce
   // a malformed Subject header that some Outlook clients render as raw MIME.
-  const title = `"At a Glance" Local Housing STATS and News ${data.date}`;
+  // Optional title_hook goes first (lib/report-title.js, 12/11/26).
+  const title = reportTitle(data);
   // Tiny Meridian stub at create time; update-note-body.js PUTs the full
   // buildResponsiveBody() later, which then always registers as a major edit
   // and fires the broadcast. See stubBody() docblock before changing this.

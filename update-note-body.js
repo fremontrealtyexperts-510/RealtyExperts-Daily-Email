@@ -39,6 +39,7 @@ const https = require('https');
 const { verifyBroadcast, printVerdict } = require('./verify-broadcast');
 const { buildResponsiveBody } = require('./lib/html-builders');
 const { GITHUB_RAW_BASE, GITHUB_PAGES_BASE } = require('./lib/config');
+const { reportTitle } = require('./lib/report-title');
 
 // Supabase config
 const SUPABASE_HOST = 'hbsodfrxadlfladdgvgy.supabase.co';
@@ -158,7 +159,7 @@ async function updateNoteBody({ jsonFile = 'daily-market-template.json', htmlFil
     throw new Error('ADMIN_TOKEN not found in .env');
   }
 
-  const title = `"At a Glance" Local Housing STATS and News ${data.date}`;
+  const title = reportTitle(data);
 
   console.log(`📝 Updating Agent Hub note: ${noteId}`);
   console.log(`   Title: ${title}`);
