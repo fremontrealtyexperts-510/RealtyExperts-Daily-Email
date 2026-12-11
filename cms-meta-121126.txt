@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/11/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/11/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 11, 2026: mortgage rates have been above 7% for 12 straight weeks, which costs a Fremont buyer about $649 more a month than a year ago, consumer prices fell 0.1% in November, and Nvidia is down 27.7% in a month.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+mortgage rates, 7 percent, Freddie Mac, Mortgage News Daily, Fremont mortgage payment, CPI, inflation, gas prices, Nvidia, Jensen Huang, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, gold, silver, Brent, bitcoin
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
