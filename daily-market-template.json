@@ -1,66 +1,75 @@
 {
-  "date": "12/11/26",
-  "time": "9:52 AM PT",
+  "date": "12/12/26",
+  "time": "2:39 PM PT",
   "real_estate": {
-    "rate_30year": "7.33%",
-    "rate_15year": "6.94%",
-    "homebuilder": "Mortgage rates are stuck on unlucky number 7.",
-    "commentary": "Some say 13 is unlucky. For housing, it is 7. Freddie Mac’s weekly 30-year average was 7.23% on Thursday, the 12th straight week above 7%, up from 6.22% a year ago and 6.16% in the first week of January (chart).\n\nMortgage News Daily’s 30-year average was 7.33% Thursday, with the 15-year at 6.94%. On Fremont’s $1,181,889 median list price with 20% down, 7.33% works out to about $6,501 a month in principal and interest, $649 more than at 6.30% a year ago. Market Briefs put the gap at about $270 a month on a $400,000 loan; at Freddie Mac’s 7.23% and 6.22% it is $268, so that one checks out.\n\nSeven may be lucky at the casino. Not at the closing table.\n\n• Board wide: 1,892 listings across our 15 city table, counting active and in contract together, from 1,898 on Thursday, with 132 coming soon and 60 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 495 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 499 on Thursday. 424 are on the market and 71 are coming soon.\n• Fremont: 172 live, 134 active, 28 coming soon and 10 brand new. The median on market list price is $1,181,889 at $756 a square foot, and the typical active listing has been out 50 days.\n• The rest of the ledger: Hayward 135, Milpitas 72, Newark 62, Union City 54.\n• Across all five cities the median is $999,888 at $672 a square foot. 216 homes are priced under a million, and 182 have been sitting 60 days or longer.",
+    "rate_30year": "7.25%",
+    "rate_15year": "6.87%",
+    "homebuilder": "Mortgage rates eased Friday, but markets are betting on more Fed hikes.",
+    "commentary": "Mortgage News Daily’s 30-year average slipped to 7.25% Friday, down 0.08 point, with the 15-year at 6.87%, as the 10-year Treasury yield eased to 4.88%. On Fremont’s $1,153,500 median list price with 20% down, 7.25% works out to about $6,295 a month in principal and interest, $607 more than at 6.26% a year ago.\n\nThe Fed raised rates on Wednesday, and futures traders now put the odds of another hike on Jan. 27 at 80%, with nearly two more priced in by the end of April (chart). Mortgage rates follow the 10-year more than the Fed, but a Fed that is still hiking makes it harder for them to fall.\n\nRate cuts: out of stock.\n\n• Board wide: 1,872 listings across our 15 city table, counting active and in contract together, from 1,892 on Friday, with 136 coming soon and 63 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 494 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 495 on Friday. 422 are on the market and 72 are coming soon.\n• Fremont: 168 live, 132 active, 28 coming soon and 8 brand new. The median on market list price is $1,153,500 at $752 a square foot, and the typical active listing has been out 51 days.\n• The rest of the ledger: Hayward 133, Milpitas 75, Newark 64, Union City 54.\n• Across all five cities the median is $999,888 at $672 a square foot. 216 homes are priced under a million, and 182 have been sitting 60 days or longer.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/mortgage-unlucky7-121126.png",
-      "alt": "Line chart of Freddie Mac weekly 30-year mortgage rates in 2026, from 6.16% in early January to 7.23% on December 10, above 7% for 12 straight weeks since September 24. A diamond marks Mortgage News Daily’s 7.33% daily rate. Inset: on Fremont’s $1,181,889 median list price with 20% down, $6,501 a month at 7.33% versus $5,852 at 6.30% a year ago, $649 more.",
-      "caption": "Twelve straight weeks above 7%. In Fremont that is about $649 a month more than a year ago.",
-      "source": "Sources: Freddie Mac Primary Mortgage Market Survey (Dec. 10, 2026); Mortgage News Daily; Bay East MLS export (Dec. 11, 2026)."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/fed-odds-121226.png",
+      "alt": "Bar charts of Fed rate odds from fed funds futures on Dec. 11, 2026. January 27 meeting: 20.0% hold at 4.00 to 4.25%, 80.0% one hike to 4.25 to 4.50%. After the April 28 meeting: 4.6% no change, 29.6% one hike, 49.0% two hikes to 4.50 to 4.75%, 16.8% three hikes to 4.75 to 5.00%.",
+      "caption": "Futures traders see an 80% chance of another hike on Jan. 27 and nearly two more by the end of April.",
+      "source": "Sources: CME Group fed funds futures settlements (Dec. 11, 2026), odds by our calculation using the CME FedWatch method; Federal Reserve Bank of New York."
     }
   },
   "stocks": {
-    "sp500": "7,106.86 (+0.86%)",
-    "dow": "49,346.79 (+0.40%)",
-    "nasdaq": "23,649.84 (+1.35%)",
-    "note": "Cards are Friday’s prices as of 9:52 AM PT against Thursday’s close.",
-    "news": "Nvidia CEO Jensen Huang apologized to lawmakers Thursday in a closed session of the House Intelligence Committee, his third appearance on Capitol Hill. The stock fell 5.46% to $125.57 that day, 4 cents above its Nov. 20 closing low, and is down 27.7% since Nov. 11, the day he resigned. So we pressed it into an album (chart).\n\nFriday morning stocks were bouncing: the S&P 500 was up 0.86%, the Nasdaq up 1.35% and the Dow up 0.40%, with Nvidia up 1.35% near $127.27 (as of 9:52 AM PT).\n\nEvery greatest hits album needs a comeback single.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/nvidia-greatest-dips-121126.png",
-      "alt": "Parody CD back cover titled NVIDIA Greatest Dips, The Leather Jacket Sessions, with a leather jacket on a hanger. Each track is a real daily move: Nov. 12 down 4.3%, Nov. 18 down 2.9%, Nov. 20 down 14.0%, Nov. 23 up 31.5%, Nov. 24 down 5.9%, Dec. 3 down 0.8%, Dec. 4 down 7.8%, Dec. 7 down 5.7%, Dec. 9 up 2.3%, Dec. 10 down 5.5%. Total running time from Nov. 11 to Dec. 10: down 27.7%, from $173.73 to $125.57. A price line along the bottom shows the round trip from $125.53 on Nov. 20 to $165.05 on Nov. 23 and back to $125.57.",
-      "caption": "NVIDIA’s month as an album: down 27.7% since Nov. 11, and Thursday’s close sat 4 cents above the Nov. 20 low, so the whole reinstatement rally is gone.",
-      "source": "Source: Nasdaq, NVIDIA daily closing prices, Nov. 11 to Dec. 10, 2026. A parody, not affiliated with NVIDIA."
-    }
+    "sp500": "7,066.17 (+0.28%)",
+    "dow": "48,993.88 (-0.31%)",
+    "nasdaq": "23,587.96 (+1.09%)",
+    "note": "Cards are Friday’s close against Thursday’s.",
+    "news": "Here is how Friday ended, since Friday’s report went out midmorning. The S&P 500 rose 0.28% to 7,066.17 after being up 0.86% in the morning, the Nasdaq gained 1.09% and the Dow slipped 0.31%. Nvidia rose 1.56% to $127.53.\n\nFor the week, the S&P 500 lost 3.16%, the Dow 3.48% and the Nasdaq 2.48%. Most of the damage came Thursday, the day the inflation report landed and the day after the Fed’s hike, when the S&P 500 fell 2.91%.\n\nThe market went bargain hunting Friday. It did not fill the cart."
   },
   "economy": {
     "us10year": "4.88% (-0.05%)",
-    "gold": "$3,703.10 (-0.51%)",
-    "silver": "$42.59 (-2.99%)",
-    "wti": "$90.18 (+0.54%)",
+    "gold": "$3,720.60 (-0.04%)",
+    "silver": "$43.29 (-1.39%)",
+    "wti": "$84.77 (-6.00%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is a live quote as of 9:52 AM PT against Treasury’s Thursday close. Gold and silver are December COMEX prices as of 9:52 AM PT against Thursday’s settlements. Brent is Thursday’s ICE settlement of the February contract; Friday’s had not settled.",
-    "commentary": "Consumer prices fell 0.1% in November, the first monthly drop since June, as gasoline fell 8.6% (chart). Groceries rose 0.6%, the biggest jump since April. Prices are still up 3.7% from a year ago, with core prices up 2.9%, and the Fed, citing elevated inflation, raised rates on Wednesday.\n\nThe 10-year Treasury yield was near 4.88% Friday (as of 9:52 AM PT), after Treasury’s 4.93% close Thursday. Gold’s December contract was near $3,703.10 (-0.51%) and silver near $42.59 (-2.99%) as of 9:52 AM PT. Oil slid Friday: Brent’s February contract was near $85.01, down 5.73% as of 9:52 AM PT, after settling Thursday at $90.18.\n\nA correction: Thursday’s gold and silver cards showed late afternoon prices, not the settlements. Gold settled Thursday at $3,722.20, down 1.43%, and silver at $43.90, down 3.44%. Market Briefs had gold at $3,715, down 2.27%, and Brent at $89.68, down 0.02%; Brent actually settled at $90.18, up 0.54%.\n\nYour gas tank got a holiday discount. Your grocery cart did not.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/cpi-monthly-121126.png",
-      "alt": "Bar chart of monthly changes in the seasonally adjusted Consumer Price Index in 2026: January +0.2%, February +0.3%, March +0.9%, April +0.6%, May +0.5%, June -0.4%, July +0.1%, August +0.4%, September +0.6%, October +0.4%, November -0.1%. Side panel for November: gasoline -8.6%, groceries +0.6%, all prices +3.7% from a year ago.",
-      "caption": "Prices fell 0.1% in November, the first drop since June, as gas fell 8.6%.",
-      "source": "Source: U.S. Bureau of Labor Statistics, Consumer Price Index (Dec. 10, 2026)."
-    }
+    "note": "The 10-Year is Treasury’s Friday yield against Thursday’s. Gold and silver are Friday’s December COMEX settlements against Thursday’s. Brent is Friday’s ICE settlement of the February contract.",
+    "commentary": "November’s inflation report, itemized (chart): gasoline fell 8.6% and energy 4.6% in the month, while food rose 0.5%, groceries 0.6% and tomatoes 11.5%. That left overall prices down 0.1% for the month but up 3.7% from a year ago, and core prices, which leave out food and energy, up 2.9%, the most since September 2025 (chart). Even after the sale, gas is still up 22.2% from a year ago.\n\nOne more gauge on the shelf: the M2 money supply hit a record $23.5 trillion in October, up 5.9% from a year earlier, the fastest growth since May 2022 (chart).\n\nThe 10-year Treasury yield ended Friday at 4.88%, down 0.05. Gold settled at $3,720.60 (-0.04%) and silver at $43.29 (-1.39%). Brent’s February contract settled at $84.77, down 6.00%.\n\nThe pump gave a discount. The produce aisle did not.",
+    "feature_images": [
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/cpi-receipt-121226.png",
+        "alt": "Parody grocery receipt from Inflation Mart for November 2026, cashier B.L.S. Price changes from October, seasonally adjusted: gasoline -8.6% (you saved 8.6%, still +22.2% versus November 2025), energy -4.6%, utility gas -1.7%, used cars -1.6%, eggs -1.3%, airfare 0.0%, rent and shelter +0.4%, food +0.5%, groceries +0.6%, electricity +0.7%, car insurance +0.8%, beef +1.4%, coffee +1.6%, tomatoes +11.5% (+24.0% versus a year ago). This month, all items -0.1%; versus a year ago +3.7%; core +2.9%. An angry tomato and a gas pump on sale sit beside it.",
+        "caption": "November, itemized: gas went on sale, tomatoes jumped 11.5% in a month.",
+        "source": "Source: U.S. Bureau of Labor Statistics, Consumer Price Index, November 2026 (Dec. 10, 2026). A parody, not a real store or receipt."
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/cpi-yoy-121226.png",
+        "alt": "Line chart of consumer prices from a year earlier, January 2022 to November 2026. All items peaked at 9.1% in June 2022, fell to 2.3% in April 2025, rose to 4.2% in May 2026 and was 3.7% in November. Core, excluding food and energy, peaked at 6.6% in September 2022 and was 2.9% in November. October 2025 and October 2026 have no reading because no October 2025 index was published.",
+        "caption": "Prices are up 3.7% from a year ago; core prices up 2.9%, the most since September 2025.",
+        "source": "Source: U.S. Bureau of Labor Statistics, Consumer Price Index (Dec. 10, 2026)."
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/m2-121226.png",
+        "alt": "Line chart of the M2 money supply from 1959 to October 2026, reaching a record $23.5 trillion, with recessions shaded. A lower panel shows growth from a year earlier: a peak of 26.8% in February 2021, the first yearly declines on record from December 2022 to February 2024, and 5.9% in October 2026.",
+        "caption": "M2 hit a record $23.5 trillion, up 5.9% in a year, the fastest growth since May 2022.",
+        "source": "Sources: Federal Reserve Board, H.6 Money Stock Measures; National Bureau of Economic Research."
+      }
+    ]
   },
   "crypto": {
-    "btc": "$46,905 (-1.37%)",
-    "eth": "$1,444.30 (-1.90%)",
-    "xrp": "$0.77 (-3.69%)",
-    "commentary": "Bitcoin was near $46,905 Friday, down 1.37% over 24 hours (as of 9:52 AM PT). Ether was near $1,444.30 and XRP near $0.77.\n\nCrypto winter, right on schedule.",
-    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 9:52 AM PT."
+    "btc": "$48,066 (+2.85%)",
+    "eth": "$1,469.20 (+1.73%)",
+    "xrp": "$0.78 (+1.18%)",
+    "commentary": "Bitcoin was near $48,066 Saturday, up 2.85% over 24 hours (as of 2:39 PM PT). Ether was near $1,469.20 and XRP near $0.78.\n\nCrypto: the one aisle open on Saturday.",
+    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 2:39 PM PT."
   },
   "sources": [
-    "https://www.freddiemac.com/pmms",
-    "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
     "https://www.bls.gov/cpi/",
-    "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
-    "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
+    "https://www.federalreserve.gov/releases/h6/current/default.htm",
+    "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+    "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+    "https://www.newyorkfed.org/markets/reference-rates/effr",
+    "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
     "https://www.cnbc.com/quotes/.SPX",
     "https://www.cnbc.com/quotes/@GC.1",
     "https://www.cnbc.com/quotes/@LCO.1",
     "https://www.coingecko.com/en/coins/bitcoin"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/951665ce-788c-42c2-971e-edda1400a15f",
-  "qr_code_path": "note-qr-951665ce.png",
-  "title_hook": "Rates Stuck on Unlucky 7 + NVIDIA Drops a Greatest Dips Album"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/b913f568-d916-4eef-a332-62c8b7da152d",
+  "qr_code_path": "note-qr-b913f568.png",
+  "title_hook": "Your Inflation Receipt Is In: Gas on Sale, Tomatoes Up 11.5%"
 }
