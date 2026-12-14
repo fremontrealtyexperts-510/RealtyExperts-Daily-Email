@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/14/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/14/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 14, 2026: investors bought 32.6% of homes sold last quarter as regular buyers pulled back, investors own 17.1% of California single-family homes, bitcoin is down 62% from its peak, and the 30-year sits at 7.25%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+home investors, investor home purchases, BatchData Investor Pulse, investor-owned homes, California, JPMorgan pyramid tower, housing affordability, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, GameStop, eBay, gold, silver, Brent, bitcoin, quantum computing
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
