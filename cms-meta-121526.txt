@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/15/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/15/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 15, 2026: Taiwan buyers turn to haunted homes at up to half off, the bigger SALT deduction nearly tripled for $250,000 to $500,000 earners, Oracle jumped after earnings, and the 30-year sits at 7.25%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+haunted homes, Taiwan housing, stigmatized property disclosure, California Civil Code 1710.2, SALT deduction, SALT cap, property tax, Prop 13, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, Oracle earnings, gold, silver, Brent, bitcoin, Strategy
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
