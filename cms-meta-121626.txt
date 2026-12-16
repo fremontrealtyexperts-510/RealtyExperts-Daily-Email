@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/16/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/16/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 16, 2026: Nvidia gave back half its value in 49 sessions, Wall Street banks earned record fees financing data centers, Tether's cushion thins, and the 30-year sits at 7.24%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+Nvidia stock, data centers, data center debt, Morgan Stanley, Goldman Sachs, JPMorgan, Tether, stablecoin, bitcoin, gold, Reserve Bank of Australia, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, S&P 500, Dow, Nasdaq, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
