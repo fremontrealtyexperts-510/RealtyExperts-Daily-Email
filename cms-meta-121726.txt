@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/17/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/17/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 17, 2026: Nvidia bounced back, police recovered $200 million of its stolen chips, builder confidence is tied for its lowest since 2011, and the 30-year sits at 7.25%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+Nvidia stock, Nvidia chips, Micron, Apple, builder confidence, NAHB, housing starts, new homes, S&P 500 history, stock market returns, bitcoin, crypto, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
