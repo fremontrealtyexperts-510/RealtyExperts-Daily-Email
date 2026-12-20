@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/20/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/20/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 20, 2026: a 1971 new house cost $25,200, a new house now costs 4.8 years of income and a Fremont house about 12, the S&P 500 is ten for ten on five year stretches, and the 30-year sits at 7.37%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+age of assets, 1971, cost of living, home prices vs income, Fremont home prices, housing affordability, S&P 500 returns, productivity and pay, income growth, inflation history, CPI, gold standard, bitcoin, crypto, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Alameda County, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)

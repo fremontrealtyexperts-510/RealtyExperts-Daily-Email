@@ -1,72 +1,100 @@
 {
-  "date": "12/17/26",
-  "time": "9:54 AM PT",
-  "title_hook": "Nvidia Bounced Back. So Did $200 Million of Its Chips.",
+  "date": "12/20/26",
+  "time": "1:22 PM PT",
+  "title_hook": "1971 Called. It Wants Its $25,200 House Back.",
   "real_estate": {
-    "rate_30year": "7.25%",
-    "rate_15year": "6.85%",
-    "homebuilder": "Builder confidence is tied for its lowest since 2011. Fremont's brand new homes did not get the memo.",
-    "commentary": "Homebuilders are having a rougher December than the rest of us. The NAHB/Wells Fargo builder confidence index fell 1 point to 24, tied for its lowest reading since December 2011 (chart). Current sales slipped to 26, buyer traffic held at 16, and the West, which includes California, fell to 19 on NAHB's three month average, its lowest since January 2012. Fewer builders cut prices (42%, from 46%), but the cuts got bigger: 7% on average, the most since December 2022.\n\nThis morning's construction report agreed. Single family starts fell 6.5% in November to a 786,000 annual pace, the slowest since May 2020, according to Census Bureau data.\n\nHere, brand new homes are holding up better than the national mood. In our five cities, 15 of the 42 homes built in 2025 or 2026 are in contract (36%), against 21% of resale homes. On Nov. 18 it was 10 of 42 (24%).\n\nMortgage News Daily's 30-year average was 7.25% on Wednesday, up 0.01, with the 15-year at 6.85%. On Fremont's $1,148,000 median list price with 20% down, 7.25% works out to about $6,265 a month in principal and interest, $598 more than at 6.27% a year ago.\n\nBuilders are gloomy. Nobody told the new homes in Fremont.\n\n• Board wide: 1,734 listings across our 15 city table, counting active and in contract together, from 1,783 on Wednesday, with 145 coming soon and 45 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 477 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 481 on Wednesday. 397 are on the market and 80 are coming soon.\n• Fremont: 166 live, 130 active, 31 coming soon and 4 brand new. The median on market list price is $1,148,000 at $750 a square foot, and the typical active listing has been out 52 days.\n• The rest of the ledger: Hayward 128, Milpitas 71, Newark 60, Union City 52.\n• Across all five cities the median is $999,888 at $670 a square foot. 201 homes are priced under a million, and 185 have been sitting 60 days or longer.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/builder-confidence-121726.png",
-      "alt": "Line chart of the NAHB/Wells Fargo Housing Market Index from December 2025 (39) to December 2026 (24), tied for the lowest since December 2011, with the West region's three month average falling to 19. A local band shows 15 of 42 brand new homes in our five cities in contract (36%) against 21% of resale homes.",
-      "caption": "Builder confidence fell to 24, tied for the lowest since 2011. Locally, new homes are selling better than resale.",
-      "source": "Source: NAHB/Wells Fargo Housing Market Index, Dec. 16, 2026; Bay East MLS export of Dec. 17, 2026."
-    }
+    "rate_30year": "7.37%",
+    "rate_15year": "6.90%",
+    "homebuilder": "In 1970 a new house cost 2.7 years of income. Today it is 4.8. In Fremont, 12.",
+    "commentary": "This Sunday's edition borrows from a newsletter essay called \"We Now Live in the Age of Assets\": the idea that what you own is starting to matter more than what you earn. We rebuilt its six charts from the original data, and a few of its numbers needed a tune up.\n\nThe 1971 price card making the rounds gets the house right: the median new house cost $25,200, per the Census Bureau. It gets gas, movies and rent wrong. The records say 36 cents, $1.65 and $108 (1970 median rent), not 40 cents, $1.50 and $150, so our receipt keeps only what we could source (chart). Since 1971, median household income is up 9.7 times, prices overall 7.9 times, and the median new house 16.6 times.\n\nThe graphic we were sent says a house went from 2.4 years of income in 1970 to 6.9 in 2020. Census numbers say 2.7 to 4.9, and 4.8 in 2025. Smaller, but still a big climb. In Fremont, the median list price of the 60 houses on the market is $1,534,944, about 12 years of Alameda County's median household income of $127,749 (chart).\n\nMortgage News Daily's 30-year average was 7.37% on Friday, up 0.04, with the 15-year at 6.90%. On Fremont's $1,125,000 median list price with 20% down, that is about $6,213 a month in principal and interest, $689 more than at 6.22% a year ago.\n\nIn 1971 the house cost under three years of pay. In Fremont today, bring snacks.\n\n• Board wide: 1,674 listings across our 15 city table, counting active and in contract together, from 1,734 in Thursday's report, with 165 coming soon and 43 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 463 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 477 on Thursday. 375 are on the market and 88 are coming soon.\n• Fremont: 168 live, 127 active, 35 coming soon and 5 brand new. The median on market list price is $1,125,000 at $753 a square foot, and the typical active listing has been out 55 days.\n• The rest of the ledger: Hayward 119, Milpitas 71, Newark 56, Union City 49.\n• Across all five cities the median is $1,000,000 at $676 a square foot. 187 homes are priced under a million, and 177 have been sitting 60 days or longer.",
+    "feature_images": [
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/receipt-1971-122026.png",
+        "alt": "A receipt comparing 1971 and today: a new house $25,200 to $417,400 (16.6 times), median household income $9,028 to $87,460 (9.7 times), Harvard tuition $2,800 to $62,226 (22.2 times), a stamp 8 cents to 82 cents (10.3 times), a gallon of regular 36 cents to $3.34 (9.3 times), prices overall 7.9 times, and a Fremont house today at $1,534,944, 61 times the 1971 new house.",
+        "caption": "Since 1971, pay grew a little faster than prices. Houses and Harvard grew a lot faster.",
+        "source": "Source: Census Bureau; Harvard Crimson and Harvard registrar; USPS; DOE/EIA and AAA (Dec. 20, 2026); Minneapolis Fed CPI; MLS export of Dec. 20, 2026."
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/years-of-income-122026.png",
+        "alt": "Bar chart of the median price of a new U.S. house divided by median household income: 2.7 years in 1970, 3.6 in 1980, 4.1 in 1990, 4.0 in 2000, 4.5 in 2010, 4.9 in 2020 and 4.8 in 2025. A highlighted Fremont bar shows 12.0: the $1,534,944 median list price of houses on the market against Alameda County's $127,749 median household income.",
+        "caption": "A new house went from 2.7 years of income in 1970 to 4.8 in 2025. In Fremont, about 12.",
+        "source": "Source: Census Bureau New Residential Sales, CPS Table H-5 and ACS 2025 1-year (B19013); MLS export of Dec. 20, 2026."
+      }
+    ]
   },
   "stocks": {
-    "sp500": "7,174.35 (+2.87%)",
-    "dow": "48,887.33 (+2.03%)",
-    "nasdaq": "24,327.52 (+3.75%)",
-    "note": "Cards are live prices as of 9:54 AM PT against Wednesday’s close.",
-    "news": "Nvidia bounced. After closing Tuesday at $119.22, its lowest close since May 2025, it rose 3.41% Wednesday and was up 10.38% at $136.08 this morning, about 14% above Tuesday's close. It is still about 43% below its Oct. 6 record close of $239.24 and down about 27% for 2026. It has been here before: Carson Group strategist Ryan Detrick counts drops of 89.7% in 2002, 85.1% in the financial crisis and 66.4% in 2022.\n\nIts chips had a big week too. Police in Southern California recovered more than $200 million worth of Nvidia chips from two stolen tractor trailers and returned them to the carrier, CNBC reported. Micron, which reports after today's close, rose 7.87% Wednesday after Apple committed about $8.5 billion to buy memory for its cellular modems from Micron's Virginia plant, with production starting in 2028.\n\nThe indexes came along. As of 9:54 AM PT, the S&P 500 was up 2.87% at 7,174.35, the Dow up 2.03% and the Nasdaq up 3.75%, putting the Dow back in the green for 2026, up 1.71% for the year. Zoom out and the S&P 500 has had 72 up years and 26 down years since 1928 (chart). The average year returned 11.9% with dividends, yet only 7 of 98 years landed within 2 points of it. 2026 was up 3.0% through Wednesday, and this morning's jump carries it to about 6.0%.\n\nNvidia found its bounce and the police found its chips. The average year is still missing.",
+    "sp500": "7,301.33 (+1.46%)",
+    "dow": "49,574.63 (+1.23%)",
+    "nasdaq": "24,888.18 (+1.92%)",
+    "note": "Markets are closed for the weekend. Cards are Friday's closes against Thursday's.",
+    "news": "Stocks ended the week strong. The S&P 500 rose 1.46% Friday to 7,301.33, its third straight gain and 5.9% in three days, with the Nasdaq up 1.92% and the Dow up 1.23%. For the week, the S&P gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%.\n\nThe essay's favorite stock chart: every five year stretch of the S&P 500 since 1976 has been positive, ten for ten, about 12.0% a year with dividends, turning $1 into about $289 (chart). Three of the graphic's ten bars were off by 0.6 to 2.7 points (1976 to 1990); ours are the corrected numbers. 2026, the first year of the next stretch, is up 7.9% with dividends through Friday.\n\nTen for ten. The 2000s made the team on a technicality.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/sp500-year-bricks-121726.png",
-      "alt": "Chart with one brick for every S&P 500 calendar year since 1928, stacked into 10 point return piles: 26 down years on the left, 72 up years on the right, the most common pile 10 to 20% with 22 years, the worst year 1931 at minus 43.8% and the best 1954 at plus 52.6%. 2026 so far sits in the 0 to 10% pile at plus 3.0% through Dec. 16.",
-      "caption": "Every S&P 500 year since 1928, one brick each: 72 up, 26 down, and almost never average.",
-      "source": "Source: NYU Stern (Aswath Damodaran) for 1928 to 1987; S&P 500 Total Return index (Yahoo Finance) for 1988 to 2026."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/sp500-5yr-122026.png",
+      "alt": "Horizontal bar chart of S&P 500 total returns with dividends for each five year stretch from 1976 to 2025: 91.6%, 95.6%, 86.5%, 115.4%, 132.0%, 2.8% (2001 to 2005), 12.0% (2006 to 2010), 80.8%, 103.0% and 96.2%. All ten are positive; $1 became about $289, or 12.0% a year. A dashed bar shows 2026 to 2030 at +7.9% one year in.",
+      "caption": "Ten five year stretches since 1976, ten wins. The 2000s barely made it.",
+      "source": "Source: NYU Stern (Damodaran) annual S&P 500 returns with dividends; Yahoo Finance S&P 500 Total Return index (^SP500TR), through Dec. 18, 2026."
     }
   },
   "economy": {
-    "us10year": "4.98% (+0.08%)",
-    "gold": "$3,722.00 (+2.29%)",
-    "silver": "$43.59 (+4.35%)",
-    "wti": "$86.18 (+3.62%)",
+    "us10year": "4.98% (-0.01%)",
+    "gold": "$3,677.90 (-0.98%)",
+    "silver": "$43.14 (-1.08%)",
+    "wti": "$90.02 (+0.40%)",
     "oil_label": "Brent Crude",
-    "note": "The 10-Year is the live yield as of 9:54 AM PT against Treasury’s Wednesday close. Gold and silver are live front month COMEX futures against Wednesday’s settlements. Brent is Wednesday’s ICE settlement of the February contract.",
-    "commentary": "The 10-year Treasury yield was 4.98% this morning, up from Treasury's official 4.90% on Wednesday, which was up from 4.84% Tuesday (the newsletter printed 4.93%, up 0.04). Yields and stocks rose together.\n\nGold settled Wednesday at $3,638.80, down 2.66%, and was back at $3,722.00 this morning, up 2.29%. Silver settled at $41.77, down 3.61%, and was at $43.59, up 4.35%. The newsletter's gold price of $3,703 was an overnight tick, not Wednesday's settlement. Brent's February contract settled Wednesday at $86.18, up 3.62% (the newsletter had $88.06), and was near $88.97 this morning.\n\nGold had a bad Wednesday and a good Thursday. Everything is bouncing this week."
+    "note": "Markets are closed for the weekend. The 10-Year is Treasury's Friday close against Thursday's. Gold and silver are Friday's final front month COMEX futures prices against Thursday's. Brent is Friday's ICE settlement of the February 2027 contract, against its own Thursday settlement.",
+    "commentary": "The 10-year Treasury yield ended Friday at 4.98%, down 0.01 from Thursday, per Treasury. Gold finished Friday at $3,677.90, down 0.98%, and silver at $43.14, down 1.08%. Brent's February contract settled at $90.02, up 0.40% against its own Thursday settlement.\n\nTwo of the essay's charts are about pay. By the Economic Policy Institute's current numbers, output per hour is up 308% since 1948 and typical pay 146%, with the lines parting in the early 1970s (chart); the graphic we were sent used EPI's 2018 numbers (+246% and +115% through 2017). In Piketty and Saez's tax return data, average income for the bottom 90% was up 210% from 1917 by 1973 and 211% by 2024, while the top 1% did most of its 277% climb after 1980 (chart).\n\nEconomists argue about why: technology, global trade, the shift from wages to benefits, even how you measure prices all get blamed. The charts show the gap; they do not settle the argument.\n\nFifty years of charts, and economists still have not agreed on one of them.",
+    "feature_images": [
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/productivity-pay-122026.png",
+        "alt": "Line chart from 1948 to 2025 of cumulative growth after inflation: net productivity of the total economy up 308% and compensation of private sector production and nonsupervisory workers up 146%, with the lines parting in the early 1970s.",
+        "caption": "Since 1948, output per hour is up 308% and typical pay 146%, by EPI's measure.",
+        "source": "Source: Economic Policy Institute, The Productivity-Pay Gap, data release of Nov. 2026."
+      },
+      {
+        "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/income-growth-122026.png",
+        "alt": "Line chart from 1917 to 2024 of growth in average real income, excluding capital gains: the bottom 90% rose to +210% by 1973 and stood at +211% in 2024, while the top 1% stayed near flat until the mid 1960s and reached +277% in 2024.",
+        "caption": "The bottom 90% reached +210% by 1973 and +211% in 2024. The top 1%: +277%.",
+        "source": "Source: Piketty and Saez, tables updated to 2024 (TabFig2024.xlsx, Table A4)."
+      }
+    ]
   },
   "crypto": {
-    "btc": "$46,161 (+7.76%)",
-    "eth": "$1,490.83 (+13.32%)",
-    "xrp": "$0.78 (+8.53%)",
-    "commentary": "Bitcoin was near $46,161 this morning, up 7.76% over 24 hours, and ether was near $1,490.83, up 13.32% (as of 9:54 AM PT). Even after the jump, bitcoin is about 47% below the $87,509 where it ended 2025.\n\nFurther out on the crypto limb it has been worse. A CNBC analysis estimates that three crypto-linked holdings of the Trump family, WLFI tokens and stakes in Trump Media and American Bitcoin, fell 88% on paper this year through Dec. 8, from about $4.5 billion to $540 million, while bitcoin fell 46% over the same stretch (chart). The WLFI token alone went from about 14 cents in January to under a penny.\n\nWhen bitcoin catches a cold, the coins and stocks built around it catch the flu.",
-    "note": "Crypto prices are CoinGecko’s, with the change over 24 hours, as of 9:54 AM PT.",
+    "btc": "$46,613 (-1.29%)",
+    "eth": "$1,546.37 (-0.76%)",
+    "xrp": "$0.78 (-1.28%)",
+    "note": "Crypto prices are CoinGecko's, with the change over 24 hours, as of 1:22 PM PT.",
+    "commentary": "Bitcoin was near $46,613 this afternoon, down 1.29% over 24 hours, and ether was near $1,546.37, down 0.76% (as of 1:22 PM PT).\n\nIf you have wondered why bitcoin fans keep bringing up 1971, this is the chart. On Aug. 15, 1971 the U.S. stopped letting foreign governments trade dollars for gold, the dollar's last link to gold. U.S. prices rose 2.4 times in the 171 years before 1971 and 7.9 times in the 54 years since: a dollar's worth of 1800 stuff cost 49 cents in 1900 and $18.97 in 2025 (chart). The essay itself says the gold change alone does not explain housing costs or the pay gap.\n\nThe dollar left gold in 1971. Bitcoin fans have been bringing it up ever since.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/crypto-holdings-vs-btc-121726.png",
-      "alt": "Bar chart of CNBC's estimate of three crypto-linked holdings of the Trump family (WLFI tokens and stakes in Trump Media and American Bitcoin): about $4.5 billion at the start of 2026 and $540 million on Dec. 8, down 88% on paper, beside bitcoin's 46% drop over the same stretch.",
-      "caption": "CNBC's estimate: these crypto-linked holdings fell 88% on paper through Dec. 8; bitcoin fell 46%.",
-      "source": "Source: CNBC analysis of disclosures, corporate records and FactSet data, Dec. 16, 2026; bitcoin from Yahoo Finance daily closes."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/cpi-since-1800-122026.png",
+      "alt": "Line chart of the U.S. consumer price level from 1800 to 2025, with 1800 equal to $1: 49 cents in 1900, $2.39 in 1971 and $18.97 in 2025. Prices rose 2.4 times from 1800 to 1971, falling in 53 of those years, and 7.9 times from 1971 to 2025, falling in one (2009).",
+      "caption": "Prices rose 2.4 times in the 171 years before 1971 and 7.9 times in the 54 since.",
+      "source": "Source: Federal Reserve Bank of Minneapolis, Consumer Price Index, 1800 to present."
     }
   },
   "sources": [
-    "https://eyeonhousing.org/2026/12/housing-market-in-deep-freeze-as-2027-approaches/",
-    "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index",
-    "https://eyeonhousing.org/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist/",
-    "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
-    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-    "https://www.cnbc.com/quotes/NVDA",
-    "https://www.cnbc.com/quotes/.SPX",
+    "https://dividendology.substack.com/",
+    "https://www.census.gov/construction/nrs/xls/price_cust.xlsx",
+    "https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-households/h05.xlsx",
+    "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b19013.dat",
+    "https://about.usps.com/who-we-are/postal-history/domestic-letter-rates-since-1863.pdf",
+    "https://www.usps.com/ship/first-class-mail.htm",
+    "https://www.thecrimson.com/article/1971/1/5/tuition-rises-next-year-in-college/",
+    "https://registrar.fas.harvard.edu/tuition-and-fees",
+    "https://gasprices.aaa.com/",
+    "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
     "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
     "https://finance.yahoo.com/quote/%5ESP500TR/history/",
+    "https://www.epi.org/productivity-pay-gap/",
+    "https://github.com/Economic/productivity_pay_gap",
+    "https://eml.berkeley.edu/~saez/TabFig2024.xlsx",
+    "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "https://www.cnbc.com/quotes/.SPX",
     "https://www.cnbc.com/quotes/@GC.1",
+    "https://www.cnbc.com/quotes/@SI.1",
     "https://www.cnbc.com/quotes/@LCO.1",
-    "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
     "https://www.coingecko.com/en/coins/bitcoin"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/87cbc5f3-89fe-45f2-a570-e50ea8b9d937",
-  "qr_code_path": "note-qr-87cbc5f3.png"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/b089f23f-1e16-448d-a5a7-d83bf04019a0",
+  "qr_code_path": "note-qr-b089f23f.png"
 }
