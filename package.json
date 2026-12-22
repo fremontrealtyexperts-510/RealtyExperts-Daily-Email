@@ -9,7 +9,7 @@
     "email": "node generate-daily-email.js daily-market-template.json",
     "inventory": "node update-inventory.js",
     "generate": "node generate-daily-email.js",
-    "test": "echo \"No tests configured\" && exit 0"
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [
     "real-estate",

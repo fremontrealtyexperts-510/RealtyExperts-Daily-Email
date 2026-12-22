@@ -61,7 +61,7 @@ node post-to-incom.js --dry-run
 node post-to-incom.js
 
 # 7. VERIFY the live pages (do NOT trust the script's "✅" — see §6). The gate:
-node verify-cms-publish.js     # asserts the LIVE chart VALUES match RE-v2 (not just "bars exist"), and the share image loads
+node verify-cms-publish.js     # asserts the LIVE chart VALUES match the day's MLS export (not just "bars exist"), and the share image loads
 ```
 
 Order matters: **generate → push (host chart JS) → post-to-incom.** If you post before the
@@ -74,14 +74,15 @@ chart JS is on Pages, the chart 404s in browsers until Pages catches up.
 | File | Role |
 |---|---|
 | `cms-content.json` | **Daily editorial input.** `{ newsletter_html, meta:{description,keywords,copyright?,robots?} }`. Composed each morning (§3). |
-| `generate-cms-page.js` | Builds the CMS artifacts. Reads `cms-content.json` (editorial) **+** the master sheet's **`RE-v2`** tab live (chart data, 12 cities). Writes 3 files (§4). |
+| `generate-cms-page.js` | Builds the CMS artifacts. Reads `cms-content.json` (editorial) **+** the MLS export named for the report date (chart data, 12 cities, via `lib/mls-export.js`). Writes 3 files (§4). |
 | `alameda-interactive-MMDDYY.html` | The node **body** posted to both blog + landing. Newsletter (inline HTML) + `<div id="chart">` + `<script src=…alameda-chart-MMDDYY.js>`. |
 | `alameda-chart-MMDDYY.js` | **External** chart data + `Plotly.newPlot('chart',…)`. **Must be hosted on GitHub Pages.** |
 | `cms-meta-MMDDYY.txt` | Title / copyright / description / keywords / robots sidecar (parsed by `post-to-incom.js`). |
 | `push-to-github.sh` | Hosts the 3 CMS artifacts on GitHub Pages (copies them into a fresh clone, commits, pushes). The chart JS hosting is the critical part. |
 | `post-to-incom.js` | Logs into Drupal and publishes BLOG + LANDING (§5). Flags: `--dry-run`, `--blog-only`, `--landing-only`, `--date`, `--html`, `--meta`. |
 | `lib/incom-client.js` | Headless Drupal client (curl-based): `login()`, `getForm()` (scrapes form_token/form_id/changed), `postNode()`, `extractFormFields()`. |
-| `lib/google-sa.js` | Service-account reader for the `RE-v2` sheet (chart data). |
+| `lib/mls-export.js` | Finds the MLS export by its MMDDYY name and reads its listings. Used by both inventory charts and the verifier. |
+| `lib/google-sa.js` | Service-account sign-in and Google Sheets / Drive readers. |
 
 **Credentials** live in `.env`: `INCOM_LOGIN_URL`, `INCOM_USER`, `INCOM_PASS`
 (read by `readIncomCreds()`). No CAPTCHA / 2FA on this Drupal login.
@@ -136,9 +137,12 @@ node generate-cms-page.js --date 06/03/26
 #        + alameda-chart-060326.js
 ```
 
-- The **12-city chart** is read **live** from the master sheet `RE-v2!A1:Z40`
-  (sheet id `1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw`). Make sure the sheet has been
-  refreshed with today's MLS data first (it is, if Harv ran his morning export).
+- The **12-city chart** counts the MLS export **named for the report date**
+  (`MLS_Defined_Spread_Sheet_4 - MMDDYY`), the same file as the RE-Daily-1 table and the ledger.
+  No export with that date in its name = a clear error and no file written: upload it, or fix its
+  name in Drive. An export that lists a home twice is refused too. (Until 12/22/26 the chart read
+  the master sheet's RE-v2 tab, which also counted rows pasted below the export: Fremont 214
+  active instead of 116.)
 - Sanity-check the generated body **before** publishing:
 
 ```bash
@@ -228,8 +232,8 @@ node verify-cms-publish.js --local  # also gate the on-disk chart JS before post
 This is the authoritative Stage 5 gate. Unlike a presence check ("did Plotly draw? are
 there bars?"), it validates the **plotted values**: it fetches the chart JS each LIVE page
 actually loads, parses `var data`, and asserts — for all 12 cities × 7 categories — that the
-numbers **equal an independent recompute from the RE-v2 tab** (its own header-based column
-lookup, so it can't share a bug with `generate-cms-page.js`). It also fails if any category is
+numbers **equal an independent count of that date's MLS export** (its own counting, so it can't
+share a bug with `generate-cms-page.js`). It also fails if any category is
 entirely zero across cities (the exact "New column blanked" regression of 2026-07-17, which
 rendered 35 bars and passed every presence check while being wrong for a week) or if
 `Active All != CO+DE+TH`. Exit 0 = pass. **Why this exists:** a chart can render perfectly and
@@ -329,13 +333,13 @@ re-applies the share image after the body save, reusing the blog's Featured Imag
 | Landing live URL | `https://www.harvrealtor.com/alameda-Interactive` |
 | Body input format | `edit[format] = 3` (allows external `<script src>` + inline CSS; still strips inline `<script>`) |
 | Chart JS host (REQUIRED Pages) | `https://fremontrealtyexperts-510.github.io/RealtyExperts-Daily-Email/alameda-chart-MMDDYY.js` |
-| Chart data source | master sheet `RE-v2` tab, id `1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw` |
+| Chart data source | the MLS export named for the report date (`lib/mls-export.js`) |
 
 ### Gotchas checklist
 - [ ] `cms-content.json` re-composed for **today** (not reverted to yesterday by the sync).
 - [ ] Chart JS hosted on **Pages** (200 + `application/javascript`) **before** posting.
 - [ ] Order: **generate → push → wait → post-to-incom**.
-- [ ] **Run `node verify-cms-publish.js`** — the value-check gate (chart values == RE-v2, no
+- [ ] **Run `node verify-cms-publish.js`** — the value-check gate (chart values == the MLS export, no
       blank category). `post-to-incom.js`'s success message and "bars rendered" both lie; matching
       *values* do not.
 - [ ] Share image loads: the gate prints `share image: OK` on both pages (InCom builds og:image

@@ -7,8 +7,8 @@
  *   - alameda-interactive-MMDDYY.html  (standalone Plotly dashboard + newsletter)
  *   - cms-meta-MMDDYY.txt              (title / copyright / description / keywords / robots)
  *
- * The 12-city chart is read LIVE from the master sheet's "RE-v2" tab (reusing
- * lib/google-sa.js). The editorial newsletter body + meta description/keywords are
+ * The 12-city chart counts the MLS export named for the report date
+ * (lib/mls-export.js). The editorial newsletter body + meta description/keywords are
  * "composed each morning" and supplied via cms-content.json. Everything else
  * (date badge, default-city banner, title, copyright, robots) is derived.
  *
@@ -21,18 +21,19 @@
 
 const fs = require('fs');
 const path = require('path');
-const { getAccessToken, getSheetValues, SCOPES } = require('./lib/google-sa');
+const { loadListings } = require('./lib/mls-export');
 const { TEMPLATE_PATH, GITHUB_PAGES_BASE } = require('./lib/config');
 const { mlsNoticeHtml } = require('./lib/mls-notice');
 
-const SHEET_ID = '1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw';
-const REV2_RANGE = 'RE-v2!A1:Z40';
 const DEFAULT_CONTENT = path.join(__dirname, 'cms-content.json');
 
-// Chart category columns (display order) — derived from RE-v2's per-city columns.
+// Chart categories (display order), the MLS statuses that mean "on the market", and
+// the MLS building types behind each home type (duets and patio homes are detached).
 const CATS = ['CO', 'DE', 'TH', 'Active All', 'New', 'CS', 'PEND'];
+const ON_MARKET = ['ACTV', 'PCH', 'BOMK', 'NEW'];
+const TYPES = { CO: ['CO'], DE: ['DE', 'DU', 'PT'], TH: ['TH'] };
 
-// The 12 chart cities, in display order (RE-v2 also has Oakland/Sunol/San Lorenzo
+// The 12 chart cities, in display order (the export also has Oakland/Sunol/San Lorenzo
 // which are intentionally excluded from this chart).
 const CITY_ORDER = [
   'Fremont', 'Union City', 'Castro Valley', 'Danville', 'Hayward', 'Livermore',
@@ -63,50 +64,24 @@ function parseDate(mmddyy) {
 }
 
 /**
- * Parse RE-v2 rows into the chart cities. RE-v2 columns (the per-city "Total"
- * column was removed in the 2026-07-10 table redesign, so All CS / All New moved
- * left by one — indices below reflect the CURRENT layout):
- * [City, TH-Active, TH-Pend, CO-Active, CO-Pend, DU/DE/PH-Active, DU/DE/PH-Pend, All CS, All New]
- * Chart cats map: CO=CO-Active, DE=DU/DE/PH-Active, TH=TH-Active,
- *   Active All = TH+CO+DE actives, New=All New, CS=All CS, PEND = sum of the three pendings.
- * Pure (no IO) so it is unit-testable. Returns [{city, values:[...CATS]}] in CITY_ORDER.
+ * Count the day's listings into the chart cities, by the same rules as the RE-Daily-1
+ * table (mls-csv-to-images.py): CO / DE / TH are homes on the market, "Active All" is
+ * their sum, PEND is the pending homes of those types, New and CS go by status alone.
+ * Returns [{city, values:[...CATS]}] in CITY_ORDER.
  */
-function parseRev2(rows) {
-  if (!rows || rows.length < 2) throw new Error('RE-v2 returned no data rows');
-  // Locate the "All CS" / "All New" columns by header name rather than a fixed
-  // index: those two shift whenever a summary column (e.g. the per-city Total,
-  // dropped 2026-07-10) is added/removed. Fail loudly if they are gone so the
-  // chart never again silently renders New=0. The six type columns (1..6) keep
-  // their stable positions.
-  const header = (rows[0] || []).map(h => String(h || '').trim().toLowerCase());
-  const csIdx = header.findIndex(h => h.includes('all cs'));
-  const nwIdx = header.findIndex(h => h.includes('all new'));
-  if (csIdx === -1 || nwIdx === -1) {
-    throw new Error(`RE-v2 header missing "All CS"/"All New" (got: ${(rows[0] || []).join(' | ')})`);
-  }
-  const byCity = {};
-  for (const row of rows.slice(1)) {
-    const city = String(row[0] || '').trim();
-    if (!city) continue;
-    const n = i => parseInt(row[i], 10) || 0;
-    const th = n(1), thp = n(2), co = n(3), cop = n(4), de = n(5), dep = n(6), cs = n(csIdx), nw = n(nwIdx);
-    byCity[city.toLowerCase()] = {
-      CO: co, DE: de, TH: th, 'Active All': th + co + de, New: nw, CS: cs, PEND: thp + cop + dep,
+function countCities(listings) {
+  return CITY_ORDER.map((city) => {
+    const homes = listings.filter((l) => l.city === city.toUpperCase());
+    if (!homes.length) throw new Error(`the MLS export has no listings in ${city}`);
+    const count = (statuses, types) =>
+      homes.filter((l) => statuses.includes(l.status) && (!types || types.includes(l.type))).length;
+    const co = count(ON_MARKET, TYPES.CO), de = count(ON_MARKET, TYPES.DE), th = count(ON_MARKET, TYPES.TH);
+    const byCat = {
+      CO: co, DE: de, TH: th, 'Active All': co + de + th,
+      New: count(['NEW']), CS: count(['CS']), PEND: count(['PEND'], Object.values(TYPES).flat()),
     };
-  }
-  const missing = CITY_ORDER.filter(c => !byCity[c.toLowerCase()]);
-  if (missing.length) throw new Error(`RE-v2 missing chart cities: ${missing.join(', ')}`);
-  return CITY_ORDER.map(city => ({
-    city,
-    values: CATS.map(cat => byCity[city.toLowerCase()][cat]),
-  }));
-}
-
-/** Fetch RE-v2 live and parse it. */
-async function readRev2() {
-  const token = await getAccessToken(SCOPES.SHEETS_RO);
-  const rows = await getSheetValues(SHEET_ID, REV2_RANGE, token);
-  return parseRev2(rows);
+    return { city, values: CATS.map((cat) => byCat[cat]) };
+  });
 }
 
 function chartInnerJs(inventory, dateLabel) {
@@ -115,7 +90,7 @@ function chartInnerJs(inventory, dateLabel) {
   // and requires `var data = [...]` (each series {name, x, y}, the legacy Plotly
   // trace shape) to be the LAST statement before it. That parse feeds the Stage 5
   // value-check that cross-checks every plotted number against an independent
-  // RE-v2 read (the gate that caught the silent all-zero "New" column, 07-17).
+  // count of the MLS export (the gate that caught the silent all-zero "New" column, 07-17).
   // Rendering below is free to change; the first two statements are not.
   const traces = inventory.map(({ city, values }) => ({ name: city, x: CATS, y: values }));
   // Emitted to an EXTERNAL .js file (alameda-chart-MMDDYY.js) and referenced via
@@ -359,11 +334,11 @@ ${robots || 'Use default setting (ALL=INDEX,FOLLOW)'}
  * @param {object} opts.content  { newsletter_html, meta:{ description, keywords, copyright?, robots? } }
  * @param {string} [opts.outHtml] default alameda-interactive-MMDDYY.html
  * @param {string} [opts.outMeta] default cms-meta-MMDDYY.txt
- * @param {Array}  [opts.inventory] pre-parsed RE-v2 (for tests); otherwise read live
+ * @param {Array}  [opts.inventory] ready-made counts; otherwise counted from the day's export
  */
 async function generateCmsPage({ date, content, outHtml, outMeta, inventory }) {
   const { label, short, year } = parseDate(date);
-  const inv = inventory || await readRev2();
+  const inv = inventory || countCities(await loadListings(date));
   const meta = (content && content.meta) || {};
   if (!content || !content.newsletter_html) throw new Error('cms content missing newsletter_html');
   if (!meta.description || !meta.keywords) throw new Error('cms content missing meta.description / meta.keywords');
@@ -406,4 +381,4 @@ if (require.main === module) {
     .catch(err => { console.error('Error:', err.message); process.exit(1); });
 }
 
-module.exports = { generateCmsPage, parseRev2, readRev2, buildCmsHtml, buildMeta, parseDate, CATS, CITY_ORDER, DEFAULT_VISIBLE };
+module.exports = { generateCmsPage, countCities, buildCmsHtml, buildMeta, parseDate, CATS, CITY_ORDER, DEFAULT_VISIBLE };

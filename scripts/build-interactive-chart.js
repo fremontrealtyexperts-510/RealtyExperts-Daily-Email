@@ -3,13 +3,9 @@
  * build-interactive-chart.js  [outfile]  [--date MM/DD/YY]  [--email-url URL]
  *
  * Generates latest_inventory_chart.html — the Plotly dashboard pushed to the
- * teamrealtyexperts.com todays-inventory `html_display` slot — by reading the
- * master sheet's "Interactive" tab LIVE via the service account.
- *
- * Interactive tab layout (transposed): column A holds category labels
- * (CO, DU, DE, TH, Active All, New, CS, PEND, ...), row 0 holds city headers
- * across columns B+. Whatever cities are present render automatically — e.g.
- * Milpitas appears the moment it is added as a column to that tab.
+ * teamrealtyexperts.com todays-inventory `html_display` slot — by counting the
+ * MLS export named for the report date (lib/mls-export.js). The cities shown are
+ * the CITIES list below; add a name there to add a city to the chart.
  *
  * Exported as buildInteractiveChart({date, outFile, emailUrl}) for the daily
  * pipeline (update-inventory.js calls it before pushing html_display); also
@@ -17,14 +13,15 @@
  */
 
 const fs = require('fs');
-const { getAccessToken, getSheetValues, SCOPES } = require('../lib/google-sa');
+const { loadListings } = require('../lib/mls-export');
 const { GITHUB_PAGES_BASE, CHART_HTML_PATH, TEMPLATE_PATH } = require('../lib/config');
 
-const SHEET_ID = '1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw';
-const TAB_RANGE = 'Interactive!A1:Z30';
-
-// Chart category columns (display order), matched against the tab's col-A labels.
+// Chart categories and cities, in display order.
 const CATS = ['CO', 'DU', 'DE', 'TH', 'Active All', 'New', 'CS', 'PEND'];
+const CITIES = [
+  'FREMONT', 'UNION CITY', 'CASTRO VALLEY', 'DANVILLE', 'HAYWARD', 'LIVERMORE',
+  'NEWARK', 'PLEASANTON', 'SAN RAMON', 'DUBLIN', 'SAN LEANDRO',
+];
 
 // LEGACY (pre-2026-07-19 Plotly grouped-bar era): per-city colors and the
 // default-visible subset. The ranked-bar renderer shows every city in one gold
@@ -37,24 +34,8 @@ const COLORS = {
 };
 const DEFAULT_VISIBLE = new Set(['FREMONT', 'UNION CITY', 'HAYWARD', 'NEWARK', 'MILPITAS']);
 
-// The Interactive-tab header occasionally carries mangled spellings — map the
-// raw header cell (spaces stripped, upper-cased) to a clean display name.
-// Unmapped names pass through trimmed + upper-cased.
-const CITY_ALIASES = {
-  'CASTROVAEY': 'CASTRO VALLEY',
-  'CASTROVALLEY': 'CASTRO VALLEY',
-  'SANLEANDRO': 'SAN LEANDRO',
-  'UNIONCITY': 'UNION CITY',
-  'SANRAMON': 'SAN RAMON',
-};
-
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December'];
-
-function normCity(raw) {
-  const key = String(raw).trim().toUpperCase().replace(/\s+/g, '');
-  return CITY_ALIASES[key] || String(raw).trim().toUpperCase();
-}
 
 function titleCase(name) {
   return name.split(' ')
@@ -73,37 +54,23 @@ function parseDate(mmddyy) {
 }
 
 /**
- * Parse raw Interactive-tab rows into an ordered list of
- * { city, values: [CO, DU, DE, TH, Active All, New, CS, PEND] }, one per city
- * column, in the tab's left-to-right order. Pure (no IO) so it can be tested
- * against synthetic sheets — e.g. to confirm a newly-added Milpitas column.
+ * Count the day's listings into { city, values: [...CATS] }, one per chart city.
+ * These are the Hub's own definitions, not the website chart's: a home type counts
+ * every listing of that type whatever its status, and "Active All" is status ACTV
+ * only (no New, no price changes). The chart's footnote says they overlap.
  */
-function parseInventory(rows) {
-  if (!rows || !rows.length) throw new Error('Interactive tab returned no rows');
-
-  const cities = (rows[0] || []).slice(1).map(normCity);  // drop corner cell
-  if (!cities.length) throw new Error('Interactive tab header has no city columns');
-
-  // category label (trimmed) -> array of per-city cells
-  const byCat = {};
-  for (const row of rows.slice(1)) {
-    const label = String(row[0] || '').trim();
-    if (label) byCat[label] = row.slice(1);
-  }
-  const missing = CATS.filter(c => !byCat[c]);
-  if (missing.length) throw new Error(`Interactive tab missing category rows: ${missing.join(', ')}`);
-
-  return cities.map((city, i) => ({
-    city,
-    values: CATS.map(cat => parseInt(byCat[cat][i], 10) || 0),
-  }));
-}
-
-/** Fetch the Interactive tab live and parse it. */
-async function readInventory() {
-  const token = await getAccessToken(SCOPES.SHEETS_RO);
-  const rows = await getSheetValues(SHEET_ID, TAB_RANGE, token);
-  return parseInventory(rows);
+function countCities(listings) {
+  return CITIES.map((city) => {
+    const homes = listings.filter((l) => l.city === city);
+    if (!homes.length) throw new Error(`the MLS export has no listings in ${city}`);
+    const type = (t) => homes.filter((l) => l.type === t).length;
+    const status = (s) => homes.filter((l) => l.status === s).length;
+    const byCat = {
+      CO: type('CO'), DU: type('DU'), DE: type('DE'), TH: type('TH'),
+      'Active All': status('ACTV'), New: status('NEW'), CS: status('CS'), PEND: status('PEND'),
+    };
+    return { city, values: CATS.map((cat) => byCat[cat]) };
+  });
 }
 
 function renderHtml(inventory, dateLabel, emailUrl) {
@@ -117,7 +84,7 @@ function renderHtml(inventory, dateLabel, emailUrl) {
   // count printed, category chips at 44px touch size, all cities always shown.
   // This surface (glance-api html_display) allows inline <script>, so the whole
   // chart ships self-contained: data + styles + renderer in this one fragment.
-  // Categories here are the 8-cat Interactive-tab set (adds DU = Duet vs .com).
+  // Categories here are the Hub's 8 (adds DU = Duet vs .com).
   // All DOM is built with createElement/textContent.
   return `<style>
 .date-badge{text-align:center;margin:6px 0;}
@@ -243,7 +210,7 @@ async function buildInteractiveChart({ date, outFile, emailUrl } = {}) {
   const { label, short } = parseDate(date);
   const url = emailUrl || `${GITHUB_PAGES_BASE}/daily-market-glance-${short}.html`;
   const out = outFile || CHART_HTML_PATH;
-  const inventory = await readInventory();
+  const inventory = countCities(await loadListings(date));
   const html = renderHtml(inventory, label, url);
   fs.writeFileSync(out, html);
   return { cities: inventory.length, bytes: html.length, path: out };
@@ -274,4 +241,4 @@ if (require.main === module) {
     .catch(err => { console.error('Error:', err.message); process.exit(1); });
 }
 
-module.exports = { buildInteractiveChart, readInventory, parseInventory, renderHtml };
+module.exports = { buildInteractiveChart, countCities, renderHtml, CATS };

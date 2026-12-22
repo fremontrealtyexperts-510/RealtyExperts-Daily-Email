@@ -15,10 +15,12 @@
  *   3. NO category ("CO","DE","TH","Active All","New","CS","PEND") is entirely
  *      zero across cities  ← the exact "blank column" failure mode.
  *   4. Per city: Active All == CO + DE + TH   (internal consistency).
- *   5. Per city / per category: the chart value EQUALS a value recomputed
- *      INDEPENDENTLY from the RE-v2 tab (its own header-based column lookup, so
- *      it cannot share a bug with generate-cms-page.js). This is the real
- *      value-check: it catches wrong numbers, not just missing ones.
+ *   5. Per city / per category: the chart value EQUALS a value counted
+ *      INDEPENDENTLY from the MLS export named for that date (its own counting,
+ *      so it cannot share a bug with generate-cms-page.js). This is the real
+ *      value-check: it catches wrong numbers, not just missing ones. Until
+ *      12/22/26 it recounted the master sheet's RE-v2 tab, the same source as
+ *      the chart, and so passed a chart that counted homes twice.
  *   6. Structural: newsletter markers + Plotly lib + live-inventory strip
  *      (`hb-li-total` + teaser `<script src>`) present in the live HTML.
  *   7. The Bay East MLS Rule 12.9 notice is on the live page (dates from
@@ -44,12 +46,9 @@
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
-const sa = require('./lib/google-sa');
+const { loadListings } = require('./lib/mls-export');
 const { TEMPLATE_PATH } = require('./lib/config');
 
-const SHEET_ID = '1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw';
-const REV2_RANGE = 'RE-v2!A1:Z40';
-const SCOPE = 'https://www.googleapis.com/auth/spreadsheets.readonly';
 // Mirror generate-cms-page.js (kept local so the verifier stays independent of it).
 const CATS = ['CO', 'DE', 'TH', 'Active All', 'New', 'CS', 'PEND'];
 const CITY_ORDER = [
@@ -67,41 +66,19 @@ function httpGet(url, headers = {}) {
   });
 }
 
-// Independent RE-v2 -> expected chart values (header-based; does NOT reuse the
-// generator's parseRev2, so a shared off-by-one cannot hide here).
-async function expectedFromRev2() {
-  const token = await sa.getAccessToken(SCOPE);
-  const r = await httpGet(
-    `https://sheets.googleapis.com/v4/spreadsheets/${SHEET_ID}/values/${encodeURIComponent(REV2_RANGE)}?valueRenderOption=UNFORMATTED_VALUE`,
-    { Authorization: `Bearer ${token}` }
-  );
-  if (r.status !== 200) throw new Error(`RE-v2 read HTTP ${r.status}: ${r.body.slice(0, 200)}`);
-  const rows = JSON.parse(r.body).values || [];
-  if (rows.length < 2) throw new Error('RE-v2 returned no data rows');
-  const H = rows[0].map((h) => String(h || '').trim().toLowerCase());
-  const col = {
-    thA: H.findIndex((h) => h.startsWith('th active')),
-    thP: H.findIndex((h) => h.startsWith('th pending')),
-    coA: H.findIndex((h) => h.startsWith('co active')),
-    coP: H.findIndex((h) => h.startsWith('co pending')),
-    ddA: H.findIndex((h) => h.includes('du/de/ph') && h.includes('active')),
-    ddP: H.findIndex((h) => h.includes('du/de/ph') && h.includes('pending')),
-    cs: H.findIndex((h) => h.includes('all cs')),
-    nw: H.findIndex((h) => h.includes('all new')),
-  };
-  for (const [k, v] of Object.entries(col)) {
-    if (v === -1) throw new Error(`RE-v2 header missing the ${k} column (got: ${rows[0].join(' | ')})`);
-  }
-  const n = (row, i) => { const x = parseInt(row[i], 10); return Number.isFinite(x) ? x : 0; };
+// The listings -> expected chart values. Counted here on purpose, without the
+// generator's countCities, so a counting mistake there cannot hide.
+function expectedFromListings(listings) {
+  const typeOf = { CO: 'CO', DE: 'DE', DU: 'DE', PT: 'DE', TH: 'TH' };
   const byCity = {};
-  for (const row of rows.slice(1)) {
-    const city = String(row[0] || '').trim();
-    if (!city) continue;
-    const thA = n(row, col.thA), coA = n(row, col.coA), ddA = n(row, col.ddA);
-    byCity[city.toLowerCase()] = {
-      CO: coA, DE: ddA, TH: thA, 'Active All': thA + coA + ddA,
-      New: n(row, col.nw), CS: n(row, col.cs), PEND: n(row, col.thP) + n(row, col.coP) + n(row, col.ddP),
-    };
+  for (const { city, status, type } of listings) {
+    const key = city.toLowerCase();
+    const c = byCity[key] || (byCity[key] = Object.fromEntries(CATS.map((cat) => [cat, 0])));
+    const homeType = typeOf[type];
+    if (status === 'NEW') c.New += 1;
+    if (status === 'CS') c.CS += 1;
+    if (status === 'PEND' && homeType) c.PEND += 1;
+    if (/^(ACTV|PCH|BOMK|NEW)$/.test(status) && homeType) { c[homeType] += 1; c['Active All'] += 1; }
   }
   return byCity;
 }
@@ -130,10 +107,10 @@ function checkChartValues(chartData, expected) {
     const co = val('CO'), de = val('DE'), th = val('TH'), aa = val('Active All');
     if (aa !== co + de + th) issues.push(`${d.name}: "Active All" ${aa} != CO+DE+TH (${co + de + th})`);
     const exp = expected[d.name.toLowerCase()];
-    if (!exp) { issues.push(`${d.name}: no RE-v2 row to cross-check against`); continue; }
+    if (!exp) { issues.push(`${d.name}: no listings in the MLS export to cross-check against`); continue; }
     for (const cat of CATS) {
       const cv = val(cat);
-      if (cv !== exp[cat]) issues.push(`${d.name} "${cat}": chart ${cv} != RE-v2 ${exp[cat]}`);
+      if (cv !== exp[cat]) issues.push(`${d.name} "${cat}": chart ${cv} != MLS export ${exp[cat]}`);
     }
   }
   return { issues, catTotal };
@@ -246,7 +223,7 @@ async function verifyPage(label, url, short, expected) {
   const { issues, catTotal } = checkChartValues(data, expected);
   out.lines.push(`category totals: ${CATS.map((c) => `${c}=${catTotal[c]}`).join('  ')}`);
   if (issues.length) { out.ok = false; issues.forEach((i) => out.lines.push('✗ ' + i)); }
-  else out.lines.push(`values cross-checked against RE-v2: ${data.length} cities × ${CATS.length} categories all match`);
+  else out.lines.push(`values cross-checked against the MLS export: ${data.length} cities × ${CATS.length} categories all match`);
   return out;
 }
 
@@ -269,8 +246,8 @@ async function main() {
   console.log('='.repeat(64));
 
   let expected;
-  try { expected = await expectedFromRev2(); }
-  catch (e) { console.error(`\n❌ Could not read RE-v2 source of truth: ${e.message}`); process.exit(1); }
+  try { expected = expectedFromListings(await loadListings(date)); }
+  catch (e) { console.error(`\n❌ Could not read the MLS export: ${e.message}`); process.exit(1); }
 
   const targets = [
     ['BLOG', `https://www.harvrealtor.com/HarvRealtor-daily-market-glance-${short}`],
@@ -286,7 +263,7 @@ async function main() {
       const { issues, catTotal } = checkChartValues(data, expected);
       out.lines.push(`category totals: ${CATS.map((c) => `${c}=${catTotal[c]}`).join('  ')}`);
       if (issues.length) { out.ok = false; issues.forEach((i) => out.lines.push('✗ ' + i)); }
-      else out.lines.push('values match RE-v2 (pre-publish gate OK)');
+      else out.lines.push('values match the MLS export (pre-publish gate OK)');
     } catch (e) { out.ok = false; out.lines.push(e.message); }
     results.push(out);
   }
@@ -311,4 +288,4 @@ if (require.main === module) {
   main().catch((e) => { console.error('Fatal:', e.message); process.exit(1); });
 }
 
-module.exports = { checkChartValues, parseChartData, expectedFromRev2, shareImage };
+module.exports = { checkChartValues, parseChartData, expectedFromListings, shareImage };
