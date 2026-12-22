@@ -138,7 +138,8 @@ node generate-cms-page.js --date 06/03/26
 ```
 
 - The **12-city chart** counts the MLS export **named for the report date**
-  (`MLS_Defined_Spread_Sheet_4 - MMDDYY`), the same file as the RE-Daily-1 table and the ledger.
+  (`MLS_Defined_Spread_Sheet_4 - MMDDYY`) in the Drive folder `Daily-Realty-Experts`, the same
+  file as the RE-Daily-1 table and the ledger. A sheet anywhere else is ignored.
   No export with that date in its name = a clear error and no file written: upload it, or fix its
   name in Drive. An export that lists a home twice is refused too. (Until 12/22/26 the chart read
   the master sheet's RE-v2 tab, which also counted rows pasted below the export: Fremont 214

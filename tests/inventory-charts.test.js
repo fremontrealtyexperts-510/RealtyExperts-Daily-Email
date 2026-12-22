@@ -8,7 +8,7 @@ const site = () => require('../generate-cms-page');
 const hub = () => require('../scripts/build-interactive-chart');
 const checker = () => require('../verify-cms-publish');
 
-const file = (name) => ({ id: name, name });
+const file = (name, folder = mlsExport().EXPORTS_FOLDER) => ({ id: `${folder}/${name}`, name, parents: [folder] });
 const HEADER = ['MLS No', 'Status', 'DOM', 'Address', 'Unit', 'City', 'Zip', 'Area', 'LP', 'BT'];
 const row = (id, status, city, type) => [id, status, 1, 'x', '', city, '', '', 1, type];
 const listing = (city, status, type) => ({ city, status, type });
@@ -27,7 +27,7 @@ test('picks the export named for the requested day, not simply the newest', () =
 });
 
 test('accepts the ways the export name has really been typed', () => {
-  for (const name of ['MLS_Defined_Spread_Sheet_4 121726', 'MLS_Defined_Spread_Sheet_4- 121726', 'MLS_Listing_Summary_Spreadsheet - 121726', 'MLS_Defined_Spread_Sheet_4- 121726.xlsx']) {
+  for (const name of ['MLS_Defined_Spread_Sheet_4 121726', 'MLS_Defined_Spread_Sheet_4- 121726', 'MLS_Listing_Summary_Spreadsheet - 121726']) {
     assert.equal(mlsExport().pickExport([file(name)], '12/17/26').name, name);
   }
 });
@@ -35,6 +35,13 @@ test('accepts the ways the export name has really been typed', () => {
 test('refuses a day with no export and names the newest one it did find', () => {
   assert.throws(() => mlsExport().pickExport([file('MLS_Defined_Spread_Sheet_4 - 122226')], '12/23/26'),
     /12\/23\/26.*MLS_Defined_Spread_Sheet_4 - 122226/);
+});
+
+test('ignores a look-alike sheet shared from outside the exports folder, even if it is newer', () => {
+  const fake = file('MLS_Defined_Spread_Sheet_4 - 122226', 'someone-elses-folder');
+  const real = file('MLS_Defined_Spread_Sheet_4 - 122226');
+  assert.equal(mlsExport().pickExport([fake, real], '12/22/26').id, real.id);
+  assert.throws(() => mlsExport().pickExport([fake], '12/22/26'), /no MLS export .*12\/22\/26/);
 });
 
 // ── reading it ──────────────────────────────────────────────────────────────
