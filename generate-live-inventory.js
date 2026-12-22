@@ -5,9 +5,9 @@
  * Builds live-inventory.json for the harvrealtor.net /live-inventory page.
  *
  * Source: the newest dated "MLS_Defined_Spread_Sheet_4- MMDDYY" (or, since
- * 10/02/26, "MLS_Listing_Summary_Spreadsheet - MMDDYY") file in Drive
- * (the raw Paragon export, discovered the same way mls-pipeline.js getRows()
- * does), read via the service account with valueRenderOption=UNFORMATTED_VALUE.
+ * 10/02/26, "MLS_Listing_Summary_Spreadsheet - MMDDYY") file in the Drive
+ * folder Daily-Realty-Experts (the raw Paragon export, found by
+ * lib/mls-export.js), read via the service account with valueRenderOption=UNFORMATTED_VALUE.
  *
  * NOT the master sheet's MLS_Defined_Spread_Sheet_4 tab: reading the dated
  * sheet directly avoids depending on the master tab's fill timing. (The tab
@@ -50,6 +50,7 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const sa = require('./lib/google-sa');
+const { listExports, newestExport } = require('./lib/mls-export');
 const { TEMPLATE_PATH } = require('./lib/config');
 
 const SCOPE =
@@ -192,24 +193,6 @@ function parseCsv(text) {
   return rows.filter((r) => r.some((c) => c !== ''));
 }
 
-// Newest dated Paragon export the service account can see (Sheet or CSV),
-// discovered exactly like mls-pipeline.js getRows(). Either export name counts:
-// "MLS_Defined_Spread_Sheet_4 - MMDDYY" or, since 10/02/26,
-// "MLS_Listing_Summary_Spreadsheet - MMDDYY"; newest by modifiedTime wins.
-async function findNewestExport(token) {
-  const q = encodeURIComponent(
-    "(name contains 'MLS_Defined' or name contains 'MLS_Listing_Summary') and trashed=false and mimeType!='application/vnd.google-apps.folder'"
-  );
-  const r = JSON.parse((await apiGet(
-    `https://www.googleapis.com/drive/v3/files?q=${q}&fields=files(id,name,mimeType,modifiedTime)&orderBy=modifiedTime desc&pageSize=10`,
-    token
-  )).body);
-  const SHEET = 'application/vnd.google-apps.spreadsheet';
-  const f = (r.files || []).find((x) => x.mimeType === SHEET || x.mimeType === 'text/csv');
-  if (!f) throw new Error('no MLS_Defined* / MLS_Listing_Summary* Sheet/CSV visible to the service account');
-  return f;
-}
-
 // Read the dated file as rows. Google Sheet -> Sheets API with
 // valueRenderOption=UNFORMATTED_VALUE (CSV export would render "#########"
 // for $1M+ prices). Raw CSV upload -> download and parse.
@@ -230,7 +213,7 @@ async function readExportRows(file, token) {
 async function buildLiveInventory({ date = null, outFile = null } = {}) {
   const out = outFile || path.join(__dirname, 'live-inventory.json');
   const token = await sa.getAccessToken(SCOPE);
-  const source = await findNewestExport(token);
+  const source = newestExport(await listExports(token));
   console.log(`source: ${source.name} (${source.mimeType === 'text/csv' ? 'csv' : 'google-sheet'}, modified ${source.modifiedTime})`);
   const rows = await readExportRows(source, token);
   if (!rows.length) throw new Error('sheet returned no rows');

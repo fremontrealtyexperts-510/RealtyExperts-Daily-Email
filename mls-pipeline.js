@@ -7,15 +7,15 @@
  *   2. Renders RE-Daily-1.png (table) + RE-Daily-2.png (chart) via mls-csv-to-images.py.
  *   3. Archives yesterday's PNGs and uploads today's to Raw-data. [needs Raw-data folder = Editor]
  *
- * Data source: a local CSV path if given, else the newest MLS_Defined_Spread* or (since
- * 10/02/26) MLS_Listing_Summary* file the service account can see in Drive (i.e.
- * uploaded into the shared Raw-data folder). A Google Sheet source is read via the
+ * Data source: a local CSV path if given, else the newest export in the Drive folder
+ * Daily-Realty-Experts (lib/mls-export.js). A Google Sheet source is read via the
  * Sheets API with UNFORMATTED_VALUE, never the Drive CSV export: that export renders
  * DISPLAY values ("$1,250,000", or "#########" when the LP column is too narrow).
  * No external deps (Node built-ins + the python renderer).
  */
 const https = require('https'), crypto = require('crypto'), fs = require('fs'),
       path = require('path'), { execFileSync } = require('child_process');
+const { listExports, newestExport } = require('./lib/mls-export');
 
 const KEY = path.join(__dirname, 'harvrealtor-0819122f6566-google-drive.json');
 const SHEET_ID = '1YxbK29giJO6XDQAV3RHXml2vjMejmtBpZfD3ICW_gTw';
@@ -74,13 +74,8 @@ const toCsv = rows => rows.map(r => r.map(v => {
 }).join(',')).join('\n') + '\n';
 async function getRows(token) {
   if (LOCAL_CSV) { console.log('CSV source: local', LOCAL_CSV); return parseCsv(fs.readFileSync(LOCAL_CSV, 'utf8')); }
-  // Harv's Paragon export arrives under either name: "MLS_Defined_Spread_Sheet_4 - MMDDYY"
-  // or, since 10/02/26, "MLS_Listing_Summary_Spreadsheet - MMDDYY". Match both; newest wins.
-  const q = encodeURIComponent("(name contains 'MLS_Defined' or name contains 'MLS_Listing_Summary') and trashed=false and mimeType!='application/vnd.google-apps.folder'");
-  const r = j((await req('GET', `https://www.googleapis.com/drive/v3/files?q=${q}&fields=files(id,name,mimeType,modifiedTime)&orderBy=modifiedTime desc&pageSize=10`, token)).body);
   const SHEET = 'application/vnd.google-apps.spreadsheet';
-  const f = (r.files || []).find(x => x.mimeType === 'text/csv' || x.mimeType === SHEET); // newest CSV upload or auto-converted Sheet
-  if (!f) throw new Error("no MLS_Defined* / MLS_Listing_Summary* CSV/Sheet visible to the service account — upload today's export to a shared Drive folder first");
+  const f = newestExport(await listExports(token)); // a CSV upload or an auto-converted Sheet
   console.log('CSV source: Drive', f.name, `(${f.mimeType === SHEET ? 'google-sheet' : 'csv'}, ${f.modifiedTime})`);
   if (f.mimeType === SHEET) {
     // Sheets API, NOT the Drive CSV export: the export renders DISPLAY values, so a

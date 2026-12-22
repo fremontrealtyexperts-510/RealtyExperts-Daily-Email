@@ -2,10 +2,11 @@
 /**
  * build-interactive-chart.js  [outfile]  [--date MM/DD/YY]  [--email-url URL]
  *
- * Generates latest_inventory_chart.html — the Plotly dashboard pushed to the
- * teamrealtyexperts.com todays-inventory `html_display` slot — by counting the
- * MLS export named for the report date (lib/mls-export.js). The cities shown are
- * the CITIES list below; add a name there to add a city to the chart.
+ * Generates latest_inventory_chart.html, the ranked bar chart pushed to the
+ * teamrealtyexperts.com todays-inventory `html_display` slot, by counting the
+ * MLS export named for the report date (lib/mls-export.js). Cities and counts are
+ * the harvrealtor.com chart's (countCities in generate-cms-page.js), so the two
+ * always agree; change them there.
  *
  * Exported as buildInteractiveChart({date, outFile, emailUrl}) for the daily
  * pipeline (update-inventory.js calls it before pushing html_display); also
@@ -13,15 +14,12 @@
  */
 
 const fs = require('fs');
+const site = require('../generate-cms-page');
 const { loadListings } = require('../lib/mls-export');
 const { GITHUB_PAGES_BASE, CHART_HTML_PATH, TEMPLATE_PATH } = require('../lib/config');
 
-// Chart categories and cities, in display order.
-const CATS = ['CO', 'DU', 'DE', 'TH', 'Active All', 'New', 'CS', 'PEND'];
-const CITIES = [
-  'FREMONT', 'UNION CITY', 'CASTRO VALLEY', 'DANVILLE', 'HAYWARD', 'LIVERMORE',
-  'NEWARK', 'PLEASANTON', 'SAN RAMON', 'DUBLIN', 'SAN LEANDRO',
-];
+// The website chart's categories plus the Hub's own Duet button.
+const CATS = [...site.CATS, 'DU'];
 
 // LEGACY (pre-2026-07-19 Plotly grouped-bar era): per-city colors and the
 // default-visible subset. The ranked-bar renderer shows every city in one gold
@@ -54,22 +52,14 @@ function parseDate(mmddyy) {
 }
 
 /**
- * Count the day's listings into { city, values: [...CATS] }, one per chart city.
- * These are the Hub's own definitions, not the website chart's: a home type counts
- * every listing of that type whatever its status, and "Active All" is status ACTV
- * only (no New, no price changes). The chart's footnote says they overlap.
+ * Count the day's listings into { city, values: [...CATS] }: the website chart's cities
+ * and counts (Harv, 12/22/26), plus the duets on the market, which "Detached" includes.
  */
 function countCities(listings) {
-  return CITIES.map((city) => {
-    const homes = listings.filter((l) => l.city === city);
-    if (!homes.length) throw new Error(`the MLS export has no listings in ${city}`);
-    const type = (t) => homes.filter((l) => l.type === t).length;
-    const status = (s) => homes.filter((l) => l.status === s).length;
-    const byCat = {
-      CO: type('CO'), DU: type('DU'), DE: type('DE'), TH: type('TH'),
-      'Active All': status('ACTV'), New: status('NEW'), CS: status('CS'), PEND: status('PEND'),
-    };
-    return { city, values: CATS.map((cat) => byCat[cat]) };
+  return site.countCities(listings).map(({ city, values }) => {
+    const name = city.toUpperCase();
+    const duets = listings.filter((l) => l.city === name && l.type === 'DU' && site.ON_MARKET.includes(l.status));
+    return { city: name, values: [...values, duets.length] };
   });
 }
 
@@ -123,8 +113,8 @@ var chartMeta = ${JSON.stringify({ dateLabel })};
 var root=document.getElementById('chart');
 if(!root)return;
 var LABEL={'Active All':'Active All','New':'New','CS':'Coming Soon','PEND':'Pending','DE':'Detached','CO':'Condo','TH':'Townhouse','DU':'Duet'};
-var SUB={'Active All':'active listings','New':'new listings','CS':'coming soon listings','PEND':'pending sales','DE':'detached homes','CO':'condos','TH':'townhouses','DU':'duets'};
-var GROUPS=[{label:'Market status',cats:['Active All','New','CS','PEND']},{label:'By home type',cats:['DE','CO','TH','DU']}];
+var SUB={'Active All':'total active listings','New':'new listings','CS':'coming soon listings','PEND':'pending sales','DE':'active detached homes','CO':'active condos','TH':'active townhouses','DU':'active duets'};
+var GROUPS=[{label:'Market status',cats:['Active All','New','CS','PEND']},{label:'Active by home type',cats:['DE','CO','TH','DU']}];
 var FLAGSHIP='FREMONT';
 function titleCase(s){return String(s).split(' ').map(function(w){return w.charAt(0).toUpperCase()+w.slice(1).toLowerCase();}).join(' ');}
 function el(tag,cls){var n=document.createElement(tag);if(cls)n.className=cls;return n;}
@@ -174,7 +164,7 @@ rows.appendChild(li);
 rowByCity[d.name]={li:li,fill:f,val:v};
 });
 var note=el('p','rr-note');
-note.textContent='Each category is counted from the day\\u0027s MLS export; categories overlap and do not sum. Source: REALTY EXPERTS\\u00AE MLS export, '+(chartMeta.dateLabel||'')+'.';
+note.textContent='Active All is Detached plus Condo plus Townhouse, and Detached includes duets. Pending and Coming Soon are counted separately. Source: REALTY EXPERTS\\u00AE MLS export, '+(chartMeta.dateLabel||'')+'.';
 wrap.appendChild(title);wrap.appendChild(sub);wrap.appendChild(groups);wrap.appendChild(rows);wrap.appendChild(note);
 root.appendChild(wrap);
 function update(cat){

@@ -381,4 +381,4 @@ if (require.main === module) {
     .catch(err => { console.error('Error:', err.message); process.exit(1); });
 }
 
-module.exports = { generateCmsPage, countCities, buildCmsHtml, buildMeta, parseDate, CATS, CITY_ORDER, DEFAULT_VISIBLE };
+module.exports = { generateCmsPage, countCities, buildCmsHtml, buildMeta, parseDate, CATS, ON_MARKET, CITY_ORDER, DEFAULT_VISIBLE };
