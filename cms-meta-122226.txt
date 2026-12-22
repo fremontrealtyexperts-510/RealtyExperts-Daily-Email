@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/22/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/22/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 22, 2026: the true story behind the AI wedding jokes, California home sales at their slowest since May 2020 while Alameda County's median price rises 7.3%, chip stocks slip, oil and bitcoin jump, and the 30-year sits at 7.41%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+AI agents wedding, OpenAI, California home sales, C.A.R. November 2026, Alameda County median price, KB Home, cancellations, wire fraud, escrow, cybercrime, FBI IC3, cybersecurity stocks, Nvidia, chip stocks, Brent, oil prices, Chinese cars in Europe, bitcoin, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Dow, Nasdaq, gold, silver
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)
