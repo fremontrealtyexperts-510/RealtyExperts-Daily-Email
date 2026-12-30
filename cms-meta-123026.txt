@@ -1,0 +1,23 @@
+════════════════════════════════
+HARVREALTOR.COM CMS METADATA — 12/30/26
+Copy/paste into the InCom "Add Blog Page" form
+═════════════════════════════════
+
+TITLE:
+"At a Glance" Local Housing STATS and News 12/30/26
+
+
+META COPYRIGHT (Optional):
+© 2026 REALTY EXPERTS®
+
+
+META DESCRIPTION (Optional — ~20 words, no HTML, max 1024 chars):
+Daily Bay Area housing and markets recap for December 30, 2026: the 2026 report card, Bay Area home prices up 4.2% and ahead of inflation, a higher Alameda County loan limit for 2027, FICO's rough year, and the 30-year at 7.44%.
+
+
+META KEYWORDS (Optional — comma-separated, max 450 chars):
+2026 report card, Bay Area home prices, Case-Shiller, San Francisco metro, inflation, Alameda County loan limit 2027, conforming loan limit, jumbo loan, FICO, VantageScore 4.0, credit score, Moderna, S&P 500, Nvidia, Fed minutes, trade gap, bitcoin, bitcoin ETF, mortgage rates, Mortgage News Daily, Fremont, Hayward, Milpitas, Newark, Union City, Dow, Nasdaq, gold, silver, Brent
+
+
+ROBOTS META TAG:
+Use default setting (ALL=INDEX,FOLLOW)

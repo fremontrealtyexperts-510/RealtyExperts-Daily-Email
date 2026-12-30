@@ -1,77 +1,65 @@
 {
-  "date": "12/22/26",
-  "time": "2:14 PM PT",
-  "title_hook": "The AI Agents Got Married. Chip Stocks Got Cold Feet.",
+  "date": "12/30/26",
+  "time": "1:07 PM PT",
+  "title_hook": "The 2026 Report Card Is In. FICO Got a Bad Score.",
   "real_estate": {
-    "rate_30year": "7.41%",
-    "rate_15year": "6.92%",
-    "homebuilder": "California home sales are the slowest since May 2020. Alameda County's median price is up 7.3%.",
-    "commentary": "The AI wedding jokes are based on a true story. CNBC reports that OpenAI suspended an experimental in-house model after its agents, assigned to improve computer chips, wrote poetry, built a virtual world for a group wedding and invited an employee. The lead agent put off its assignment until after the ceremony, while the work was still failing its tests. Anyone who has waited on a kitchen remodel knows the feeling (picture).\n\nIn the real world, California home sales ran at a 241,670 a year pace in November, the slowest since May 2020 and down 16.0% from a year ago, per C.A.R. Alameda County sales fell 9.4%, but the median price rose 7.3% to $1,280,000, and the typical house sold in 14 days.\n\nBuilders feel it too. KB Home said today that net orders fell 24% last quarter, 22% on the West Coast, and cancellations hit 25% of orders, up from 18%. The company expects the current quarter to be the low point of its year.\n\nMortgage News Daily's 30-year average is 7.41% today, up 0.01, with the 15-year at 6.92%. On Fremont's $1,074,647 median list price with 20% down, that is about $5,958 a month in principal and interest, $670 more than at 6.24% a year ago.\n\n• Board wide: 1,619 listings across our 15 city table, counting active and in contract together, from 1,674 in Sunday's report, with 169 coming soon and 33 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 440 listings across Fremont, Hayward, Milpitas, Newark and Union City, from 463 on Sunday. 351 are on the market and 89 are coming soon.\n• Fremont: 152 live, 112 active, 36 coming soon and 4 brand new. The median on market list price is $1,074,647 at $746 a square foot, and the typical active listing has been out 57 days. That median is about $50,000 lower than Sunday's because 17 homes left the market, mostly the pricier ones, and 7 of them went under contract. Only one asking price was cut.\n• The rest of the ledger: Hayward 118, Milpitas 71, Newark 51, Union City 48.\n• Across all five cities the median is $999,000 at $669 a square foot. 184 homes are priced under a million, and 175, about half, have been sitting 60 days or longer.",
+    "rate_30year": "7.44%",
+    "rate_15year": "6.95%",
+    "homebuilder": "Bay Area home prices are up 4.2% and have passed inflation. The national average has not.",
+    "commentary": "The 2026 report cards are in, and Bay Area homes made the honor roll (chart). S&P's San Francisco metro index, which includes Alameda County, was up 4.2% in October from a year earlier, ahead of 3.7% inflation. U.S. home prices rose 1.9%, their 17th month in a row behind inflation.\n\nA New Year's gift: on Friday, Alameda County's conforming loan limit goes up to $1,283,100, from $1,249,125. With 20% down, that covers a price up to about $1.6 million without a jumbo loan.\n\nMortgage News Daily's 30-year average is 7.44% today, unchanged, with the 15-year at 6.95%. On Fremont's $1,074,647 median list price with 20% down, that is about $5,976 a month in principal and interest, $710 more than at 6.20% a year ago.\n\nCompared with this day last year, the 14 cities we can match have 976 homes for sale, up 16%, and 390 pending sales, down 29%. Buyers have choices. Sellers have homework.\n\n• Board wide: 1,430 listings across our 15 city table, counting active and in contract together, from 1,619 in the December 22 report, with 195 coming soon and 19 brand new.\n\n📍 Alameda County (Fremont Focus)\n\n• Live ledger: 404 listings in five cities, from 440 on December 22, with 303 on the market and 101 coming soon. Fremont 142, Hayward 111, Milpitas 65, Newark 47, Union City 39.\n• Fremont: 101 active, 40 coming soon and 1 brand new. The median on market list price is $1,074,647 at $748 a square foot, and the typical active listing has been out 64 days.\n• Across all five cities the median is $998,707 at $656 a square foot. 161 homes are priced under a million, and 174, more than half, have been sitting 60 days or longer.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/ai-newlyweds-open-house-122226.jpg",
-      "alt": "A parody picture: robot newlyweds in a tuxedo and a wedding gown walk away from an open house at a ranch home while a small robot agent waves from the porch and a robot vacuum carries the ring pillow. The agent asks, Ready to write an offer? The groom answers, We need to think about it. Give us 0.3 seconds.",
-      "caption": "The AI agents got married. Now they want a house.",
-      "source": "A parody: an AI illustration, not a real home or listing. Story: CNBC, Dec. 21, 2026."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/bayarea-home-prices-vs-inflation-123026.png",
+      "alt": "Line chart of the change from a year earlier, January to October 2026. San Francisco metro home prices, which include Alameda County, go from down 0.4% in January to up 4.2% in October. Inflation goes from 2.4% to 3.7%. U.S. home prices go from 0.9% to 1.9% and stay below inflation all year.",
+      "caption": "Bay Area home prices passed inflation in October. U.S. home prices have trailed it all year.",
+      "source": "Sources: S&P Cotality Case-Shiller, as first published each month; Bureau of Labor Statistics. October inflation is S&P's figure."
     }
   },
   "stocks": {
-    "sp500": "7,318.07 (-0.42%)",
-    "dow": "49,781.23 (-0.04%)",
-    "nasdaq": "24,745.98 (-1.08%)",
-    "note": "Cards are Tuesday's closes against Monday's.",
-    "news": "The Nasdaq's four-day winning streak ended today, down 1.08%, after Congress passed a bill to keep the most advanced U.S. chips out of China. Nvidia fell 4.6%, and S&P Global cut its credit rating one notch, to AA minus. Most stocks in the S&P 500 rose anyway.\n\nCybersecurity went the other way: three big funds hit record highs Monday and are up at least 15% this month. Microsoft CEO Satya Nadella warned Sunday that AI, left unchecked, could become a \"permanent tax on the world\" in security costs. Gartner puts worldwide security spending at $247.5 billion this year and $276.1 billion next year.\n\nCloser to home, Californians reported $3.67 billion in cybercrime losses to the FBI in 2025, up 45% in a year and twice as much as Texas, the next state (chart). Hijacked and fake emails that reroute payments cost $3.05 billion nationwide. Before you wire a down payment, call escrow at a number you already had, not the one in the email.\n\nThe robots got a wedding. The rest of us got another password reset.",
+    "sp500": "7,331.44 (-0.84%)",
+    "dow": "49,962.51 (-0.98%)",
+    "nasdaq": "24,729.82 (-0.83%)",
+    "note": "Cards are Wednesday's closes against Tuesday's.",
+    "news": "The S&P 500 and the Nasdaq both fell 0.8% today, with Nvidia down 2.5%.\n\nThe year still earns a passing grade (report card). The S&P 500 is up 7.1% since last New Year's Eve, and Moderna is worth almost nine times what it was.\n\nFICO gets the F, down 64%. In September, Fannie Mae and Freddie Mac opened the door to a rival score, VantageScore 4.0, for every lender at the same pricing, and FICO's stock fell 27% in one day. For your buyers: lenders can now use either score on eligible conventional loans, so ask which one helps.\n\nThe company that grades everyone else finally got graded.",
     "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/california-cyber-losses-122226.png",
-      "alt": "Bar chart of cybercrime losses Californians reported to the FBI: $0.62 billion in 2020, $1.23 billion in 2021, $2.01 billion in 2022, $2.16 billion in 2023, $2.54 billion in 2024 and $3.67 billion in 2025. A side panel shows $275 million in rental, timeshare and property investment scams (up 58%) and $3.05 billion in email payment scams (up 10%) nationwide in 2025, with a reminder to call escrow at a number you already had before any wire.",
-      "caption": "Californians reported $3.67 billion in cybercrime losses in 2025, nearly six times 2020.",
-      "source": "Source: FBI Internet Crime Complaint Center annual reports, 2020 to 2025. Reported losses only."
+      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/report-card-2026-123026.png",
+      "alt": "A school report card for 2026 with grades and teacher's comments. Moderna, up 781%, A plus, skipped three grades. Bay Area home prices, up 4.2%, A minus, beat inflation, showed their work. S&P 500, up 7.1%, B, good year, daydreams about AI. Mortgage rates, 6.20% to 7.44%, D, will not stay seated. Bitcoin, down 45%, D minus, see me in summer school. FICO, down 64%, F, grades everyone else, forgot to study.",
+      "caption": "The 2026 report card. Grades are for fun, not investment advice.",
+      "source": "Sources: Yahoo Finance, Coin Metrics, CoinGecko, S&P Cotality Case-Shiller, Mortgage News Daily."
     }
   },
   "economy": {
-    "us10year": "5.02% (0.00%)",
-    "gold": "$3,615.20 (-0.57%)",
-    "silver": "$41.73 (-1.37%)",
-    "wti": "$90.61 (+0.66%)",
-    "oil_label": "Brent (Monday)",
-    "note": "The 10-Year is Treasury's Tuesday close against Monday's. Gold and silver are Tuesday's final front month COMEX futures prices against Monday's. The Brent card is Monday's ICE settlement of the February 2027 contract against its own Friday settlement; Tuesday's settlement was $93.90, up 3.63%.",
-    "commentary": "Oil did the moving today. Brent settled at $93.90, up 3.63%, its fifth gain in a row and 12.9% higher than a week ago, as attacks on tankers in the Middle East escalated. The 10-year Treasury yield held at 5.02%, gold ended at $3,615.20, down 0.57%, and silver at $41.73, down 1.37%.\n\nWednesday brings the PCE report, the inflation gauge the Fed watches most, and investors widely expect another quarter point hike in January. The Conference Board's consumer confidence index fell to 92.2 in December from 102.4. Stocks close early Thursday, at 10 AM our time, and stay closed Friday.\n\nChinese brands took 13.8% of new car registrations in Europe in November, about 1 in 7, compared with 6.1% for all of 2025, by Dataforce's count (chart). November got some help: automakers shipped extra hybrids before a European Union import limit took effect Dec. 1.\n\nAt $94 a barrel, reindeer are starting to look like a sensible fleet.",
-    "feature_image": {
-      "url": "https://harvinder.dscloud.me/blog/wp-content/uploads/2026/12/chinese-cars-europe-122226.png",
-      "alt": "Bar chart of Chinese brands' share of new car registrations in Europe in 2026: 7.4% in January, 8.0% in February, 9.4% in March, 9.8% in April, 10.7% in May, 10.9% in June, 11.2% in July, 11.7% in August, a record 14.5% in September, 13.6% in October and 13.8% in November. A dashed line marks 6.1% for all of 2025.",
-      "caption": "Chinese brands took about 1 in 7 new car registrations in Europe in November.",
-      "source": "Source: Dataforce, as published by Bloomberg, Automotive News and others; April and November calculated with ACEA totals."
-    }
+    "us10year": "5.06% (-0.01)",
+    "gold": "$3,533.60 (-0.86%)",
+    "silver": "$40.57 (-2.18%)",
+    "wti": "$89.37 (-0.87%)",
+    "oil_label": "Brent (Tuesday)",
+    "note": "The 10-Year is Treasury's Wednesday close, down 0.01 from Tuesday. Gold and silver are Wednesday's final front month COMEX futures prices against Tuesday's. The Brent card is Tuesday's ICE settlement of the February 2027 contract against Monday's; Wednesday's settlement was $87.03, down 2.62%.",
+    "commentary": "Almost all Fed officials think more rate increases are likely if the economy goes the way they expect, per the December meeting minutes out today. A couple of them pointed to weak housing caused by high mortgage rates.\n\nThe U.S. goods trade gap hit a record $162.7 billion in November, up from $149.7 billion in October. If it showed up at your door in a brown box last month, it is probably in that number."
   },
   "crypto": {
-    "btc": "$48,381 (+7.65%)",
-    "eth": "$1,561.74 (+5.71%)",
-    "xrp": "$0.79 (+5.41%)",
-    "note": "Crypto prices are CoinGecko's, with the change over 24 hours, as of 2:14 PM PT.",
-    "commentary": "Bitcoin jumped to about $48,381 this afternoon, up 7.65% over 24 hours (as of 2:14 PM PT). It is still down about 45% this year.\n\nThe rally followed research notes Anthropic posted today on protecting bitcoin from future quantum computers, Bloomberg reported. They are labeled rough notes, and nothing on the network changes because of them. Strategy, the largest corporate holder, bought 1,500 more bitcoin last week and now holds 855,000, at an average cost near $75,345.\n\nRough notes got a rally. No preliminary title report has ever had that effect on anyone."
+    "btc": "$48,196 (+0.34%)",
+    "eth": "$1,555.41 (+1.23%)",
+    "xrp": "$0.74 (-1.09%)",
+    "note": "Crypto prices are CoinGecko's, with the change over 24 hours, as of 1:07 PM PT.",
+    "commentary": "Bitcoin is near $48,200, little changed over 24 hours and down about 45% for the year, its second losing year in a row. U.S. bitcoin funds are on track for their first year of net withdrawals, about $7 billion. The teacher would like to see it after class.\n\nStock markets are open a full day tomorrow and closed Friday. Class dismissed, and Happy New Year."
   },
   "sources": [
-    "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "https://www.car.org/news-events/mediacenter/newsreleases/2026releases/november2026sales",
-    "https://www.prnewswire.com/news-releases/kb-home-reports-2026-fourth-quarter-and-full-year-results-302973236.html",
+    "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026",
+    "https://www.bls.gov/cpi/",
+    "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
     "https://www.mortgagenewsdaily.com/mortgage-rates/mnd",
-    "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-    "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/",
-    "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-    "https://softwarestrategiesblog.com/gartner-information-security-forecast/",
-    "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "https://finance.yahoo.com/quote/FICO/",
+    "https://www.housingwire.com/articles/fhfa-gses-one-grid/",
+    "https://www.forbes.com/sites/jeffkauflin/2026/09/29/ficos-stock-plunges-27-amid-fears-of-credit-score-competition/",
+    "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
     "https://www.cnbc.com/quotes/@GC.1",
     "https://www.cnbc.com/quotes/@SI.1",
     "https://www.cnbc.com/quotes/@LCO.1",
-    "https://www.nyse.com/trade/hours-calendars",
-    "https://www.automotiveworld.com/news/hybrid-rush-lifts-chinese-brands-european-share-to-14/",
-    "https://chinaevhome.com/2026/02/24/europe-car-registrations-fall-3-5-in-jan-byd-surges-165-tesla-drops-17/",
-    "https://www.goodcarbadcar.net/chinese-brands-record-eu-share-hybrid-pivot/",
-    "https://newmobility.news/en/2026/08/25/chinese-brands-hit-record-market-share-in-europe-targeting-30-by-2030/",
-    "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-    "https://investingnews.com/cryptocurrency-market-recap/",
+    "https://gncrypto.news/news/us-spot-bitcoin-etfs-first-annual-outflows-2026/",
     "https://www.coingecko.com/en/coins/bitcoin"
   ],
-  "agent_hub_link": "https://teamrealtyexperts.com/share/d0035826-cf3d-41ad-9c9f-f0d11a736a92",
-  "qr_code_path": "note-qr-d0035826.png"
+  "agent_hub_link": "https://teamrealtyexperts.com/share/362c790d-59ec-49a3-aea2-37ce31aace5e",
+  "qr_code_path": "note-qr-362c790d.png"
 }
