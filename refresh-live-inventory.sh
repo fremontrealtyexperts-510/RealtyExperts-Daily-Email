@@ -5,8 +5,9 @@
 # Hands-off refresher for the harvrealtor.net live-inventory feed (homepage
 # pulse band + /live-inventory page). Regenerates live-inventory.json from the NEWEST dated
 # "MLS_Defined_Spread_Sheet_4- MMDDYY" file in Google Drive and publishes to
-# GitHub Pages, but ONLY when something is actually newer than Pages, so
-# re-runs on an unchanged Drive are silent no-ops (no commit spam):
+# GitHub Pages, but ONLY when something is actually newer than Pages and the
+# repo, so re-runs on an unchanged Drive are silent no-ops (no commit spam),
+# also while GitHub is slow to build the page (tests: npm test):
 #   - live-inventory.json (+ inventory-history.json) when the export date moved
 #
 # Since 2026-11-09 this no longer derives or publishes assistant-inventory.json.
@@ -43,13 +44,21 @@ PAGES_BASE="https://fremontrealtyexperts-510.github.io/RealtyExperts-Daily-Email
 SELF="$(cd "$(dirname "$0")" && pwd)/$(basename "$0")"
 SRC_DIR="${LIVE_INV_SRC_DIR:-$(cd "$(dirname "$0")" && pwd)}"
 STAGE="${LIVE_INV_STAGE:-${TMPDIR:-/tmp}/live-inventory-stage}"
-DST_DIR="/tmp/live-inventory-refresh-push"
+DST_DIR="${LIVE_INV_PUSH_DIR:-/tmp/live-inventory-refresh-push}"
 
 # retry N cmd...: Drive reads fail transiently (EDEADLK) while files hydrate
 retry() { local n=$1 i=1; shift; until "$@"; do [ $i -ge $n ] && return 1; i=$((i + 1)); sleep 5; done; }
 valid_json() { [ -s "$1" ] && python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$1" 2>/dev/null; }
 json_field() { python3 -c "import json,sys; print(json.load(open(sys.argv[1])).get(sys.argv[2],''))" "$1" "$2" 2>/dev/null || echo ""; }
 pages_field() { curl -sf --max-time 20 "$PAGES_BASE/$1?t=$(date +%s)" | python3 -c "import json,sys; print(json.load(sys.stdin).get(sys.argv[1],''))" "$2" 2>/dev/null || echo ""; }
+# newest website build on GitHub: waiting, done, failed, or empty when GitHub does
+# not answer. The repo is public, so this needs no sign-in (the VPS has no gh).
+pages_build() {
+  curl -sf --max-time 20 "https://api.github.com/repos/$REPO/actions/runs?branch=main&per_page=10" | python3 -c "
+import json, sys
+run = next(r for r in json.load(sys.stdin)['workflow_runs'] if 'pages' in r['path'])
+print('waiting' if run['status'] != 'completed' else 'done' if run['conclusion'] == 'success' else 'failed')" 2>/dev/null || echo ""
+}
 # newer A B: A (MM/DD/YY) is a real date and later than B (or B is unknown)
 ymd() { case "$1" in ??/??/??) echo "${1:6:2}${1:0:2}${1:3:2}" ;; *) echo "" ;; esac; }
 newer() { local a b; a=$(ymd "$1"); b=$(ymd "$2"); [ -n "$a" ] && { [ -z "$b" ] || [ "$a" \> "$b" ]; }; }
@@ -134,6 +143,23 @@ git clone --depth=1 "$CLONE_URL" "$DST_DIR" 2>&1 | tail -1
 cd "$DST_DIR"
 git config user.name "User8888-Level3"
 git config user.email "fremontrealtyexperts510@gmail.com"
+
+# --- Is the repo already ahead of the public page? ---
+# Pages can run hours behind the repo (GitHub build backlog, Wednesday, December 30,
+# 2026). If the repo already has this export, its page is only waiting to be built,
+# and another push would cancel that build and start the wait over. So leave it
+# alone, unless that build failed: then a new push is what gets the page built.
+REPO_DATE=$(json_field "$DST_DIR/live-inventory.json" date)
+if ! newer "$NEW_DATE" "$REPO_DATE"; then
+  BUILD=$(pages_build)
+  if [ "$BUILD" != failed ]; then
+    echo "The repo already has $REPO_DATE (website build: ${BUILD:-no answer from GitHub}), nothing to publish"
+    cd /
+    rm -rf "$DST_DIR"
+    exit 0
+  fi
+  echo "The repo already has $REPO_DATE, but its website build failed, pushing again to retry it"
+fi
 
 PUBLISH=""
 if [ "$LIVE_MOVED" = 1 ]; then
